@@ -1,57 +1,77 @@
 [
   {
-    "objectID": "session_notes/2026-11-05_research.html",
-    "href": "session_notes/2026-11-05_research.html",
-    "title": "03 Research",
-    "section": "",
-    "text": "HinweisWas wir heute machen\n\n\n\n\nganz viele praktische Übungen: arbeiten mit Tabellen\nTabellenkalkulationsprogramme und Code\nRecherchewege und was zu beachten ist\nnochmal Daten im Browser anschauen",
-    "crumbs": [
-      "03 Research"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-12-17_plot.html",
-    "href": "session_notes/2026-12-17_plot.html",
-    "title": "09 Plot",
-    "section": "",
-    "text": "tbd",
-    "crumbs": [
-      "09 Plot"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-19_workflow.html",
-    "href": "session_notes/2026-11-19_workflow.html",
+    "objectID": "session_notes/05_workflow.html",
+    "href": "session_notes/05_workflow.html",
     "title": "05 Workflow",
     "section": "",
-    "text": "tbd",
+    "text": "Wenn ihr ein Thema im Kopf habt und dazu Daten sucht, könnten diese Links hilfreich sein.",
     "crumbs": [
       "05 Workflow"
     ]
   },
   {
-    "objectID": "session_notes/2027-01-07_text.html",
-    "href": "session_notes/2027-01-07_text.html",
-    "title": "10 Text",
+    "objectID": "session_notes/05_workflow.html#wie-finde-ich-daten-zu-einem-thema",
+    "href": "session_notes/05_workflow.html#wie-finde-ich-daten-zu-einem-thema",
+    "title": "05 Workflow",
     "section": "",
-    "text": "tbd",
+    "text": "Wenn ihr ein Thema im Kopf habt und dazu Daten sucht, könnten diese Links hilfreich sein.",
     "crumbs": [
-      "10 Text"
+      "05 Workflow"
     ]
   },
   {
-    "objectID": "session_notes/2026-11-12_server.html",
-    "href": "session_notes/2026-11-12_server.html",
-    "title": "04 Server",
-    "section": "",
-    "text": "HinweisWas wir heute machen\n\n\n\n\nBisschen Spaß mit Musikdaten\nDatenquelle: Internet\nWie funktionieren Server?\nEin Beispiel für eine Musik-Geschichte:",
+    "objectID": "session_notes/05_workflow.html#wo-finde-ich-inspiration",
+    "href": "session_notes/05_workflow.html#wo-finde-ich-inspiration",
+    "title": "05 Workflow",
+    "section": "Wo finde ich Inspiration?",
+    "text": "Wo finde ich Inspiration?\n\nDort könnt ihr auch stöbern, wenn ihr noch kein konkretes Thema im Kopf habt. Außerdem gibt es hier riesige Listen, die euch vielleicht inspirieren können: https://github.com/awesomedata/awesome-public-datasets, https://github.com/okhosting/awesome-open-data. Ausgewähltere Daten finden sich im Archiv des leider eingestellten Newsletters “Data is plural”, wöchentlichen Mini-Challenges des “Tidy-Tuesday” oder den Daten von “Our World in Data”.",
     "crumbs": [
-      "04 Server"
+      "05 Workflow"
     ]
   },
   {
-    "objectID": "session_notes/2026-12-03_storytelling.html",
-    "href": "session_notes/2026-12-03_storytelling.html",
+    "objectID": "session_notes/05_workflow.html#wie-erstelle-ich-einen-eigenen-datensatz-über-webscraping",
+    "href": "session_notes/05_workflow.html#wie-erstelle-ich-einen-eigenen-datensatz-über-webscraping",
+    "title": "05 Workflow",
+    "section": "Wie erstelle ich einen eigenen Datensatz über Webscraping?",
+    "text": "Wie erstelle ich einen eigenen Datensatz über Webscraping?\n\nWenn ihr selbst Datensätze beispielsweise über Webscraping anlegen wollt, ist die Frage: Welche Webseiten eignen sich, was erlaubt die robots.txt-Datei und wie würde ein Datensatz aussehen, der aus der Webseite entsteht? Eine Anleitung, wie ein strukturierter Datensatz aus einer Webseite wird, findet ihr hier: https://r4ds.hadley.nz/webscraping.",
+    "crumbs": [
+      "05 Workflow"
+    ]
+  },
+  {
+    "objectID": "session_notes/05_workflow.html#methodik-pomodoro-technik",
+    "href": "session_notes/05_workflow.html#methodik-pomodoro-technik",
+    "title": "05 Workflow",
+    "section": "Methodik: Pomodoro-Technik",
+    "text": "Methodik: Pomodoro-Technik\n\nMethodisch empfehle ich sehr, mit festen Timeboxes zu arbeiten, z.B. nach der Pomodoro-Technik: ein konkretes Ziel festlegen, 25 Minuten arbeiten und dann 5 Minuten Pause machen – auch wenn man “noch nicht fertig” ist. Dann nach der Pause neu evaluieren, ob man sich verrannt hat oder die Suchstrategie anpassen könnte. Sonst verliert man sich nämlich erfahrungsgemäß leicht in der Masse der Daten.",
+    "crumbs": [
+      "05 Workflow"
+    ]
+  },
+  {
+    "objectID": "session_notes/05_workflow.html#erst-fragen-hypothesen-formulieren-dann-analysieren",
+    "href": "session_notes/05_workflow.html#erst-fragen-hypothesen-formulieren-dann-analysieren",
+    "title": "05 Workflow",
+    "section": "Erst Fragen / Hypothesen formulieren, dann analysieren",
+    "text": "Erst Fragen / Hypothesen formulieren, dann analysieren\n\nSobald ihr Daten gefunden habt, alle möglichen Fragen formulieren und anfangen, wie zu beantworten, wie wir das geübt haben. Vermutlich wollt ihr in den Daten irgendwelche Gruppen finden, zusammenfassen und dann durchzählen oder summieren. Stichwort: Pivot-Tabellen.",
+    "crumbs": [
+      "05 Workflow"
+    ]
+  },
+  {
+    "objectID": "session_notes/05_workflow.html#wo-finde-ich-anleitungen-zum-programmieren",
+    "href": "session_notes/05_workflow.html#wo-finde-ich-anleitungen-zum-programmieren",
+    "title": "05 Workflow",
+    "section": "Wo finde ich Anleitungen zum Programmieren?",
+    "text": "Wo finde ich Anleitungen zum Programmieren?\n\nWer das nicht mit Excel o.Ä. machen möchte, sondern sich weiter mit R als Programmiersprache beschäftigen, findet hier Anleitungen zum Daten-Import, zum Bearbeiten der Daten, oder auch zu Quarto, also der Umgebung, um Text und Code zusammen festzuhalten.",
+    "crumbs": [
+      "05 Workflow"
+    ]
+  },
+  {
+    "objectID": "session_notes/07_storytelling.html",
+    "href": "session_notes/07_storytelling.html",
     "title": "07 Storytelling",
     "section": "",
     "text": "tbd",
@@ -60,63 +80,223 @@
     ]
   },
   {
-    "objectID": "session_notes/2026-10-22_tools.html",
-    "href": "session_notes/2026-10-22_tools.html",
-    "title": "01 Tools",
+    "objectID": "session_notes/04_server.html",
+    "href": "session_notes/04_server.html",
+    "title": "04 Server",
     "section": "",
-    "text": "HinweisWorum es heute geht\n\n\n\n\nTheorie:\n\nGrundprinzipien der Datenarbeit (Zeit- und Projektplanung)\n\nPraxis:\n\nTabellarische Dateiformate in Tabellenkalkulation laden und aufbereiten\nFragen an einen Datensatz entwickeln\n\nTechnik:\n\nDateiformate: csv\nTools: Tabellenkalkulation, Datawrapper\n\nDaten:\n\nHundebiss-Statistik Berlin",
+    "text": "HinweisWas wir heute machen\n\n\n\n\nBisschen Spaß mit Musikdaten\nDatenquelle: Internet\nWie funktionieren Server?\nEin Beispiel für eine Musik-Geschichte:",
     "crumbs": [
-      "01 Tools"
+      "04 Server"
     ]
   },
   {
-    "objectID": "session_notes/2026-10-22_tools.html#storytelling-die-grundlagen",
-    "href": "session_notes/2026-10-22_tools.html#storytelling-die-grundlagen",
-    "title": "01 Tools",
-    "section": "Storytelling – Die Grundlagen",
-    "text": "Storytelling – Die Grundlagen\n\n1. Was ist eine Geschichte?\nGute Frage, hierzu könnte man ein eigenes Studium machen. Oder man nimmt die Abkürzung und liest ein Buch wie beispielsweise “Storytelling” von Sven Preger, der vor allem Audio-Geschichten erzählt, z.B. für den Deutschlandfunk oder den WDR. Darin steht:\n“Eine Geschichte besteht in aller Regel aus drei Basis-Elementen: eine aktiv-handelnde Person, ein konkretes Ziel und (etliche) Widerstände.\nEs gibt viele Möglichkeiten, diese Basis-Elemente zu strukturieren. In der Erzähltheorie gibt es verschiedene Modelle, wie Handlungen strukturiert sein können. Ganz klassisch, wie in den Dramen von Goethe und Schiller lernt man in der Schule oft den Aufbau, der sich bis auf Sophokles im antiken Griechenland zurückführen lässt: auslösendes Moment im ersten Akt, Zuspitzung des Konflikts im zweiten Akt, Herausforderung im dritten, Höhepunkt im vierten und dann die Auflösung im fünften Akt. Hier eine Abbildung aus einem mehr oder weniger zufällig ausgewählten Lehrbuch (Harzer 2017, 197):\n\n\n\n\n\nInsbesondere in der Filmindustrie ist mittlerweile aber auch das Konzept der “Heldenreise” verbreitet, hier dargestellt von Sven Preger in seinem Buch “Storytelling” (S. 74):\n\nDas ist natürlich ganz schön detailliert und komplex. Um die eigene Geschichte zu strukturieren, schlägt Sven Preger deshalb, kurz und prägnant, einen Erzählsatz vor:\n\n“A (der Protagonist) will B (seine Absicht/sein Ziel), weil er C (die Motivation), stößt aber auf D (Hindernisse). Diese Hindernisse muss der Protagonist überwinden, oder es zumindest versuchen. Der Erzählsatz ist damit der Kompass, an dem sich die Geschichte ausrichtet.”\n\n\n\n2. Was ist eine Nachricht?\nJetzt soll eine Geschichte ja in unserem Fall nicht fiktional sein, sondern vor allem Wissen vermitteln. Aber was ist überhaupt relevant, und damit vermittelnswert?\nIm Journalismus gibt es unterschiedliche Darstellungsformen. Grob unterteilt man in informierende und meinungsäußernde Formen. Informierend sind Nachrichten, Reportagen, Interviews oder Korrespondentenberichte. Meinungsäußernd ist zum Beispiel der Kommentar.\nEine Nachricht sollte möglichst viele der sieben wichten Fragen beantworten – diese können wir verwenden, um Fragen an unsere Daten zu entwickeln:\n\nWer? (Wer hat am meisten…? Wer hat am wenigsten…?)\nWas? (Was ist anders als vielleicht angenommen?)\nWo? (Wo häufen sich die Ereignisse?)\nWann? (Wann hat sich etwas verändert? Wie hat sich etwas entwickelt?)\nWie? (Wie hängen x und y zusammen?)\n(Warum?)\nWoher? (Woher kommen die Daten? Wer hat sie mit welchem Interesse erhoben?)\n\n(siehe Einführung in den praktischen Journalismus)\n\n\n\n\n\n\nHinweisPraktische Probe, ob eine Nachricht relevant ist\n\n\n\nDer “Küchenzuruf”: Eine Zusammenfassung der zentralen Aussage in maximal zwei Sätzen. Der Begriff wurde vom Stern-Redakteur Henri Nannen geprägt und durch eine beispielhafte Situation erklärt, in der ein gewisser Hans im Esszimmer den ‚Stern‘ liest, während „Frau Grete“ in der Küche „sich die Schürze umbindet, um sich für den Abwasch vorzubereiten“. Nach „beendigter Lektüre“ ruft Hans seiner Grete in die Küche zu: „Mensch Grete, die in Bonn spinnen komplett! Die wollen schon wieder die Steuern erhöhen!“\nDas würde man heute hoffentlich anders erklären, aber das Prinzip bleibt das gleiche:\n“Hey, hast du schon gehört? …!”",
+    "objectID": "session_notes/04_server.html#übung-musik-us-charts",
+    "href": "session_notes/04_server.html#übung-musik-us-charts",
+    "title": "04 Server",
+    "section": "Übung: Musik – US-Charts",
+    "text": "Übung: Musik – US-Charts\nSeit 1958 veröffentlicht das US-Magazin “Billboard” jeden Dienstag die “beliebtesten” Songs – basierend auf Verkäufen, Airplay und Streaming der jeweiligen Erfassungswoche. Alle Top-Titel hat Chris Dalla Riva für seinen Blog und sein Buch zusammengetragen und freundlicherweise als Google-Tabelle veröffentlicht: Billboard Hot 100 Number Ones Database.",
     "crumbs": [
-      "01 Tools"
+      "04 Server"
     ]
   },
   {
-    "objectID": "session_notes/2026-10-22_tools.html#grundprinzipien-der-datenarbeit",
-    "href": "session_notes/2026-10-22_tools.html#grundprinzipien-der-datenarbeit",
-    "title": "01 Tools",
-    "section": "Grundprinzipien der Datenarbeit",
-    "text": "Grundprinzipien der Datenarbeit\n\n\n\n\n\n\nWir verändern niemals Originaldaten.\nWir arbeiten möglichst nachvollziehbar, also möglichst nah am Original.\nWir dokumentieren unsere Arbeitsschritte, um sie reproduzieren zu können.\n\n\n→ Wir rechnen also mit Fehlern und arbeiten so, dass wir sie finden und korrigieren können.\n\n\nDas Ding mit der Objektivität…\nDie Vorstellung, Journalismus müsse “neutral” sein, ist weit verbreitet. Tatsächlich steht im Medienstaatsvertrag aber kein Wort von Neutralität in Bezug auf den Journalismus. Stattdessen sind die öffentlich-rechtlichen Medienanstalten verpflichtet zur “unabhängigen, sachlichen, wahrheitsgemäßen und umfassenden Information und Berichterstattung”. (Kann man nachlesen oder in sechs Minuten hier nachhören.)\nEin verbreitetes Zitat stammt von dem Fernseh-Journalisten Hanns Joachim Friedrichs: “Einen guten Journalisten erkennt man daran, dass er sich nicht gemein macht mit einer Sache, auch nicht mit einer guten Sache.” Das kann ohne Kontext aber leicht missverstanden werden und wird immer wieder diskutiert. Die beste Einordnung liefert ein Text von Uebermedien. Der Kern: Journalist*innen müssen berichten über alles, was in der Welt passiert. Und dürfen sich davon nicht überrollen lassen. Sonst könnten sie ihren Job nicht machen.\nWie sich Journalist*innen, insbesondere im öffentlich-rechtlichen Rundfunk, äußern dürfen, wird immer wieder angegriffen. Aktuell beispielsweise in Bayern mit Reformplänen für ein neues Rundfunkgesetz. Das will unter anderem im Prinzip eine “Informationsquote” fürs Fernsehen vorschreiben. Aber auch die Zivilgesellschaft soll sich möglichst nicht “politisch” äußern – das Demokratieförderprogramm soll gerade unter Leitung von Ministerin Karin Prien “in die Mitte” gerückt werden. Hier gut erklärt in einem Artikel der Zeit. Was bleibt: Alleine die permanente Unterstellung, dass Institutionen, die sich für ein vielfältiges und friedliches Miteinander einsetzen, “links” sind, verunsichert.\nUmso wichtiger ist gute Arbeit – und erklären, was gute Arbeit ist. Im Kontext von Daten heißt das:\n\n\n\n\n\n\nHinweisLeitlinien\n\n\n\nEs gibt viele allgemein akzeptierte Regeln für zuverlässige Recherche. Hier sind ein paar:\n\nBemühe dich, alle relevanten Quellen zu finden.\nLasse keine Quelle unter den Tisch fallen, nur weil sie etwas anderes behauptet, als du dir erhofft hast.\nMache deinen Quellen transparent.\nZitiere korrekt und ohne Aussagen aus dem Kontext zu reißen.\nFormuliere deine Erkenntnisse so deutlich und konkret wie möglich.\nWeise ehrlich darauf hin, was du nicht herausfinden konntest.\nLasse einen unabhängigen Experten über deine Arbeit schauen, bevor du sie publizierst.\n\n(vgl. Sengers und Hunter 2018, 20f)",
+    "objectID": "session_notes/04_server.html#datenquellen",
+    "href": "session_notes/04_server.html#datenquellen",
+    "title": "04 Server",
+    "section": "Datenquellen",
+    "text": "Datenquellen\n\n\n\n\n\n\nStatistisches Bundesamt\nStatistische Landesämter\ngovdata.de – Daten von Behörden, Kommunen, etc.\nDrucksachen Bundestag\nGoogle Dataset Search\n\n\nWelche Daten dürfen wir benutzen?\n“Open Data” ist ein feststehender Begriff seit vielen Jahren. In Deutschland gibt es dafür verschiedenste Regelungen, aber keine umfassende Verpflichtung, dass öffentliche Einrichtungen offene Daten verfügbar machen müssen. Dabei bedeutet das, dass man Daten frei nutzen kann, ohne weitere Einschränkungen:\n\n“Open means anyone can freely access, use, modify, and share for any purpose (subject, at most, to requirements that preserve provenance and openness).”\nhttps://opendefinition.org/\n\nIn der Praxis ist das in Deutschland oft anders umgesetzt und die datenveröffentlichende Stelle verlangt ihre Nennung. Das regelt die jeweilige Lizenz:\n\n“Gemeinfreiheit” CCO\nCC BY 4.0\n“Datenlizenz Deutschland” BY, Zero\n\ngovdata.de rät zu CC-Lizenzen",
     "crumbs": [
-      "01 Tools"
+      "04 Server"
     ]
   },
   {
-    "objectID": "session_notes/2026-10-22_tools.html#wie-plane-ich-ein-datenprojekt",
-    "href": "session_notes/2026-10-22_tools.html#wie-plane-ich-ein-datenprojekt",
-    "title": "01 Tools",
-    "section": "Wie plane ich ein Datenprojekt?",
-    "text": "Wie plane ich ein Datenprojekt?\n\n\n\n\n\n\nBeispielablauf\n\nIdee: Irgendjemand hat eine Idee…\nDatenrecherche: Welche Daten gibt es?\nQuellenkritik: Was können die Daten sagen, was nicht?\nHypothesen finden: “Drehbuch der Recherche”\nDaten analysieren: Hypothesen prüfen\nDaten einordnen lassen: Expert*innen suchen, Interviews und Hintergrundgespräche führen\nVeröffentlichung planen: Grafiken entwerfen, texten\nErgebnisse verifizieren: mindestens 4-Augen-Check",
+    "objectID": "session_notes/04_server.html#beispiel-freie-plätze-sind-rar-die-lage-in-bayerischen-frauenhäusern",
+    "href": "session_notes/04_server.html#beispiel-freie-plätze-sind-rar-die-lage-in-bayerischen-frauenhäusern",
+    "title": "04 Server",
+    "section": "Beispiel: “Freie Plätze sind rar: Die Lage in bayerischen Frauenhäusern”",
+    "text": "Beispiel: “Freie Plätze sind rar: Die Lage in bayerischen Frauenhäusern”\n2026: br24.de + CORRECTIV.Lokal → ndr.de, KATAPULT Sachsen, SWR…\n2023: correctiv.org\n\n\n\n\n\n→ Original-Website: frauenhaus-suche.de",
     "crumbs": [
-      "01 Tools"
+      "04 Server"
     ]
   },
   {
-    "objectID": "session_notes/2026-10-22_tools.html#übung-hundebiss-statistik-berlin-2024",
-    "href": "session_notes/2026-10-22_tools.html#übung-hundebiss-statistik-berlin-2024",
-    "title": "01 Tools",
-    "section": "🏋 Übung: Hundebiss-Statistik Berlin 2024",
-    "text": "🏋 Übung: Hundebiss-Statistik Berlin 2024\n\n\n\n\n\n“Gestern hat ein Hund einen Menschen schwer verletzt. Passiert sowas eigentlich öfter?”\n\n1. 🔍 Datenrecherche: Welche Daten gibt es?\n\n\nSuchtipps anzeigen\n\n\nSuchmaschine → Website Berlin\ngovdata.de → Datensatz zum Download\n\n\n\nWir mögen CSV-Dateien\n\ngrößter Vorteil: klein\nsehr schlicht, können eigentlich alle Programme öffnen\nNachteil: speichern keinen Kontext\n\n\n\n\n2. 📐 Quellenkritik: Was können die Daten sagen, was nicht?\n\nWas sind die aktuellsten verfügbaren Daten – in welchen Zyklen werden frische Daten veröffentlicht?\nKönnte es ein, dass bis zur geplanten Veröffentlichung aktualisierte Daten bereitstehen?\nWie zuverlässig sind die Daten – kommen sie möglichst direkt von der Erhebungsstelle?\nWas wissen wir über die Daten – gibt es Kontext-Informationen?\n\n\n\n3. 🤔 Hypothesen finden: “Drehbuch der Recherche”\n\nWelche Hunde haben die meisten Menschen verletzt?\nWelche Hunde haben im Verhältnis zu allen Menschen, die sie verletzt haben, die meisten Menschen schwer verletzt?\nWelche Hunde, die nicht als gefährlich gelten, haben mehr Menschen verletzt, als solche, die als gefährlich gelten?\n\n\n\n4. 🛠 Daten analysieren: Hypothesen prüfen\n\nHier: Summen bilden, Anteile ausrechnen\n\n\n\n5. 💬 Daten einordnen lassen: Interviews & Hintergrund\n\nGibt es einen Kontakt zur datenveröffentlichenden Stelle – wer ist fachlich zuständig?\nWelche Expert*innen beschäftigen sich noch mit den Daten und können in einem Hintergrundgespräch die Methodik einordnen?\n\n\n\n6. ✍️ Veröffentlichung planen: Grafiken entwerfen, texten\n\nWas ist interessant?\nDie richtige Grafik zur Aussage finden: \n\n🔗 The Visual Vocabulary, developed and published by Financial Times (FT)\n🔗 Datawrapper: “A friendly guide to choosing a chart type”\n🔗 Storytelling with Data: “SWD Chart Guide”\n\nEmpfehlung für Visualisierungen: Datawrapper\n\n\n\n7. 👀 Ergebnisse verifizieren: mindestens 4-Augen-Check\n\nAussagen auf Plausibilität prüfen\ndokumentierte Schritte nachvollziehen",
+    "objectID": "session_notes/04_server.html#übung-defekte-aufzüge-rolltreppen-in-münchen",
+    "href": "session_notes/04_server.html#übung-defekte-aufzüge-rolltreppen-in-münchen",
+    "title": "04 Server",
+    "section": "Übung: Defekte Aufzüge / Rolltreppen in München",
+    "text": "Übung: Defekte Aufzüge / Rolltreppen in München\n\n\n\n\n\nWebsite der Münchner Verkehrsgesellschaft MVG\nSchritt 1: Was wünscht sich die Website-Betreiberin – was dürfen wir automatisiert auslesen? → robots.txt\nSchritt 2: Wir schauen uns um: Was brauchen wir? → Developer-Tools öffnen (Rechtsklick oder Tastenkombination, je nach Browser + Betriebssystem) → Tipp: Interessant ist oft “Network → XHR”.\n\n\n\n\n\n\nHinweisWas ist XHR?\n\n\n\nWebseiten bestehen technisch aus HTML-Code. Hier haken “echte Programmierer” gern ein und korrigieren: HTML ist aber nur eine Auszeichnungssprache, das hat nichts mit Code zu tun.\nStimmt: HTML heißt HyperTextMarkupLanguage und kann vor allem verschiedene Elemente auf einer Website darstellen: Eine Überschrift auf dem höchsten Level wird markiert mit &lt;h1&gt; am Anfang und &lt;/h1&gt; am Ende, eher eine Unterüberschrift mit &lt;h2&gt; und &lt;/h2&gt;, eine Unterunterüberschrift mit &lt;h3&gt; und &lt;/h3&gt; und so weiter…\nLinks sind oft interessant, die sind gekennzeichnet mit &lt;a href=\"https://example.com\"&gt;Hier klicken&lt;/a&gt;. Hier klicken steht dann in Link-Formatierung auf der Website. Der Teil in Anführungszeichen hinter href= ist die URL, wo man hingeleitet wird.\nWenn jetzt eine Website was “können” soll, sich also anpassen oder Daten laden, dann nutzt man dafür JavaScript. Das ist eine Programmiersprache, die beispielsweise “wenn, dann…”-Befehle ausführen kann: “Wenn drei Sekunden vorbei sind, dann zeigst du ein neues Bild an, lieber Browser.” Oder eben: “Wenn dieser Code geladen wird, dann hole bitte die Daten im Hintergrund von folgender Website.”\nUnd solche Daten werden dann im Hintergrund übertragen, ohne dass die Website neu geladen werden muss, mittels eines “XHR”, oder ausgeschrieben “XMLHttpRequest”. Der Server bekommt also eine Anfrage: Ey, gib mal Daten. Und zwar in verschiedenen Formaten, XML steht im Namen, kann aber auch JSON sein.\n\n\nSchritt 3: Wir schauen uns die reinen Daten im Rohformat “JSON” an: Schnittstelle\nSchritt 4: Wir speichern uns die Daten ab, um sie lokal weiterzuverarbeiten.\n\n\nR-Code ausklappen\n\n\nlibrary(jsonlite)\nlibrary(rrapply)\n\nx &lt;- fromJSON(\"https://www.mvg.de/.rest/mvgZoom/api/stations\", simplifyVector = FALSE)\n\ndf &lt;- x |&gt; \n  rrapply(how=\"melt\")",
     "crumbs": [
-      "01 Tools"
+      "04 Server"
     ]
   },
   {
-    "objectID": "session_notes/2026-10-22_tools.html#langeweile",
-    "href": "session_notes/2026-10-22_tools.html#langeweile",
-    "title": "01 Tools",
-    "section": "Langeweile?",
-    "text": "Langeweile?\n\nWeiterlesen / -hören\n\nStorytelling:\n\nSven Preger (2024): “Geschichten erzählen : Storytelling für Radio und Podcast”\nBR kontrovers (2025): “Bauen im Überschwemmungsgebiet, Unterwegs mit der Dorfpolizei und mehr”\n\nDatenjournalismus:\n\nChristina Elmer, Lorenz Matzat (Hrsg.): “Handbuch Daten und KI im Journalismus”\n\nJournalismus allgemein:\n\nGabriele Hooffacker, Klaus Meier (2026): “La Roches Einführung in den praktischen Journalismus”\nMaria Ressa (2022): “How to stand up to a dictator”\nPodcast: Anja Reschke im Hotel Matze (2025): “Welche Aufgabe hat der Journalismus”\n\n\n\n\nAusprobieren\n\nimmer nett: Was waren die häufigsten Vornamen, z.B. in Rostock oder Berlin",
+    "objectID": "session_notes/04_server.html#übung-drogerie-produkte",
+    "href": "session_notes/04_server.html#übung-drogerie-produkte",
+    "title": "04 Server",
+    "section": "Übung: Drogerie-Produkte",
+    "text": "Übung: Drogerie-Produkte\nWie viel kosten 100ml Sonnencreme im Durchschnitt und was ist der niedrigste Preis für 100ml Sonnencreme?\n\n\n\n\n\n\n\nCode anzeigen\n\nurl &lt;- \"https://product-search.services.dmtech.com/de/search/crawl?query=Gesicht&allCategories.id=020401&pageSize=30&searchType=editorial-search&sort=editorial_relevance&type=search-static&enablePharmacy=true\"\nx &lt;- fromJSON(url, simplifyVector = FALSE)\n\ndf &lt;- x |&gt; \n  rrapply(how=\"melt\")",
     "crumbs": [
-      "01 Tools"
+      "04 Server"
+    ]
+  },
+  {
+    "objectID": "session_notes/04_server.html#unterwegs-im-eigenen-computer",
+    "href": "session_notes/04_server.html#unterwegs-im-eigenen-computer",
+    "title": "04 Server",
+    "section": "Unterwegs im eigenen Computer",
+    "text": "Unterwegs im eigenen Computer\nHier der Anleitung folgen und als zip-Ordner in den Seminarordner runterladen + speichern:\nCommandline Mystery: (https://github.com/veltman/clmystery)",
+    "crumbs": [
+      "04 Server"
+    ]
+  },
+  {
+    "objectID": "session_notes/04_server.html#und-auf-einem-server",
+    "href": "session_notes/04_server.html#und-auf-einem-server",
+    "title": "04 Server",
+    "section": "… und auf einem Server",
+    "text": "… und auf einem Server\n\nBeispiel: uberspace\nSehr lieber Webhoster mit Tipps für Einsteiger*innen, vielen Anleitungen, fairen Preisen und einem kostenlosen Testmonat.\n\neine eigene Website ins Netz stellen: https://u8lab.uberspace.de/howto_website/\neinen Befehl / ein Skript regelmäßig ausführen: https://u8manual.uberspace.de/services_cron/",
+    "crumbs": [
+      "04 Server"
+    ]
+  },
+  {
+    "objectID": "session_notes/02_data.html",
+    "href": "session_notes/02_data.html",
+    "title": "02 Data",
+    "section": "",
+    "text": "Theorie:\n\nWiederholung Grundprinzipien der Datenarbeit (Zeit- und Projektplanung)\nDatenquellen, Lizenzen & Open Data\n\nPraxis:\n\nTabelle aus PDF extrahieren\n\nTechnik:\n\nDateiformate: Tabellen in PDF & html\nTools: Tabula, Developertools\n\nDaten:\n\nHundebiss-Statistik Berlin & Rheinland-Pfalz :::",
+    "crumbs": [
+      "02 Data"
+    ]
+  },
+  {
+    "objectID": "session_notes/02_data.html#worum-es-heute-geht",
+    "href": "session_notes/02_data.html#worum-es-heute-geht",
+    "title": "02 Data",
+    "section": "",
+    "text": "Theorie:\n\nWiederholung Grundprinzipien der Datenarbeit (Zeit- und Projektplanung)\nDatenquellen, Lizenzen & Open Data\n\nPraxis:\n\nTabelle aus PDF extrahieren\n\nTechnik:\n\nDateiformate: Tabellen in PDF & html\nTools: Tabula, Developertools\n\nDaten:\n\nHundebiss-Statistik Berlin & Rheinland-Pfalz :::",
+    "crumbs": [
+      "02 Data"
+    ]
+  },
+  {
+    "objectID": "session_notes/02_data.html#beispiel-warum-sich-immer-mehr-menschen-krankmelden",
+    "href": "session_notes/02_data.html#beispiel-warum-sich-immer-mehr-menschen-krankmelden",
+    "title": "02 Data",
+    "section": "Beispiel: “Warum sich immer mehr Menschen krankmelden”",
+    "text": "Beispiel: “Warum sich immer mehr Menschen krankmelden”\nvon Sophie Menner, Julia Barthel, Kirsten Girschick, Josef Schön\nbr24.de / tagesschau.de\n\n\n\n\n\n\n\n\n\n\n\nWarnungWie lange dauert’s denn nun?\n\n\n\nInoffizielle Faustregel 😉: Doppelt so lange, wie du denkst + 1 Tag.",
+    "crumbs": [
+      "02 Data"
+    ]
+  },
+  {
+    "objectID": "session_notes/02_data.html#datenquellen",
+    "href": "session_notes/02_data.html#datenquellen",
+    "title": "02 Data",
+    "section": "Datenquellen",
+    "text": "Datenquellen\n\n\n\n\n\n\nStatistisches Bundesamt\nStatistische Landesämter\ngovdata.de – Daten von Behörden, Kommunen, etc.\nDrucksachen Bundestag\nGoogle Dataset Search",
+    "crumbs": [
+      "02 Data"
+    ]
+  },
+  {
+    "objectID": "session_notes/02_data.html#wo-kann-man-nach-daten-stöbern",
+    "href": "session_notes/02_data.html#wo-kann-man-nach-daten-stöbern",
+    "title": "02 Data",
+    "section": "Wo kann man nach Daten stöbern?",
+    "text": "Wo kann man nach Daten stöbern?\n\n\n\n\n\n\n“Data Is Plural”, leider eingestellter Podcast + Newsletter, Archiv\nGitHub, z.B. Suche nach “awesome dataset”\nTidyTuesday, wöchentliche Challenge, die sich vor allem auf R bezieht\nkaggle as as very popular platform for data science (but I don’t like it, to me it seems often a bit… contextless?)\nreddit\nOur World in Data\ninternational / Ländervergleich: generell UN-Daten\n\nWeltgesundheitsorganisation WHO\nHumanitäre Daten der UN-Organisation OCHA\n\n\n\nWelche Daten dürfen wir benutzen?\n“Open Data” ist ein feststehender Begriff seit vielen Jahren. In Deutschland gibt es dafür verschiedenste Regelungen, aber keine umfassende Verpflichtung, dass öffentliche Einrichtungen offene Daten verfügbar machen müssen. Dabei bedeutet das, dass man Daten frei nutzen kann, ohne weitere Einschränkungen:\n\n“Open means anyone can freely access, use, modify, and share for any purpose (subject, at most, to requirements that preserve provenance and openness).”\nhttps://opendefinition.org/\n\nIn der Praxis ist das in Deutschland oft anders umgesetzt und die datenveröffentlichende Stelle verlangt ihre Nennung. Das regelt die jeweilige Lizenz:\n\n“Gemeinfreiheit” CCO\nCC BY 4.0\n“Datenlizenz Deutschland” BY, Zero\n\ngovdata.de rät zu CC-Lizenzen",
+    "crumbs": [
+      "02 Data"
+    ]
+  },
+  {
+    "objectID": "session_notes/02_data.html#übung-hundebiss-statistik-rheinland-pfalz-2024",
+    "href": "session_notes/02_data.html#übung-hundebiss-statistik-rheinland-pfalz-2024",
+    "title": "02 Data",
+    "section": "🏋 Übung: Hundebiss-Statistik Rheinland-Pfalz 2024",
+    "text": "🏋 Übung: Hundebiss-Statistik Rheinland-Pfalz 2024\n\n\nSuchtipps anzeigen\n\n\nGoogle-Suche: “innenministerium rheinland pfalz hund filetype:pdf 2024”\n🔗\n\n\n\n\nBeispiel-Bericht anzeigen\n\n“Zahl der Verletzten durch Hundebisse in Berlin zurückgegangen” rbb24.de",
+    "crumbs": [
+      "02 Data"
+    ]
+  },
+  {
+    "objectID": "session_notes/02_data.html#tools-um-tabellen-aus-pdfs-zu-extrahieren",
+    "href": "session_notes/02_data.html#tools-um-tabellen-aus-pdfs-zu-extrahieren",
+    "title": "02 Data",
+    "section": "Tools, um Tabellen aus PDFs zu extrahieren",
+    "text": "Tools, um Tabellen aus PDFs zu extrahieren\n\ntabula Download oder gehostet (öffentlich!!)\nmit der Programmiersprache Python: camelot / excalibur\nfür komplexere Dokumente, Python-Kenntnisse nötig: docling",
+    "crumbs": [
+      "02 Data"
+    ]
+  },
+  {
+    "objectID": "session_notes/02_data.html#wie-finde-ich-tools",
+    "href": "session_notes/02_data.html#wie-finde-ich-tools",
+    "title": "02 Data",
+    "section": "Wie finde ich Tools?",
+    "text": "Wie finde ich Tools?\n\nalternativeto.net: Einstellungen: “Open Source” + eigenes Betriebssystem\ngithub.com: Code-Plattform (gehört Microsoft), die kuratierte “awesome”-Listen hat, z.B. https://github.com/topics/awesome-list\nabgucken bei anderen:\n\nDeutsche Welle Datenteam,\nBayerische Digitalagentur Byte Bayern\n30DayMapChallenge, 30DayChartChallenge",
+    "crumbs": [
+      "02 Data"
+    ]
+  },
+  {
+    "objectID": "session_notes/02_data.html#übung-hundebiss-statistik-berlin-über-die-jahre",
+    "href": "session_notes/02_data.html#übung-hundebiss-statistik-berlin-über-die-jahre",
+    "title": "02 Data",
+    "section": "🏋 Übung: Hundebiss-Statistik Berlin über die Jahre",
+    "text": "🏋 Übung: Hundebiss-Statistik Berlin über die Jahre\n\n\n\n\n\nWir erinnern uns: Auf govdata.de gab es Datensätze bis 2016 zurück…\nHerausforderungen: - wir müssen die alle runterladen (= scraping) - idealerweise brauchen wir das in einer Datei (= coding)\n\nSchritt 1: Links zu csv-Dateien sammeln\n\nBrowser öffnen + Developer-Tools ausklappen (Win/Linux: Ctrl + Shift + I or F12; macOS: Cmd + Opt + I)\nGanz links in der Ecke auf das Icon mit Rechteck und Cursor klicken (Win/Linux: Ctrl + Shift + C; macOS: Cmd + Opt + C)\njetzt zu einem csv-Button navigieren und anklicken\n\n\n\nSchritt 3: R installieren\nR-Download\n\n\nSchritt 4: RStudio installieren\nRStudio-Download\n\n\nSchritt 5: R-Projekt anlegen\nEmpfehlung für eine Ordnerstruktur:\n├── code\n├── data\n│   ├── raw\n│   ├── helpers\n│   ├── processed\n│   └── final\n└── report\n    ├── img\n    └── docs\nanlegen:\n\nAnwendung “Terminal” suchen → öffnen\nein paar Befehle ausprobieren:\n\n\nls -l listet alle Ordner und Dateien auf, mit ein paar Metadaten\ncd /hier/ein/pfad/zum/ordner springt zu einem Ordner\npwd zeigt an, in welchem Ordner man sich gerade befindet\nalle Ordner wie oben anlegen: 🪄\n\nmkdir -p code data/raw data/helpers data/processed data/final report/img report/docs\n\n\nSchritt 6: Code kopieren, ausführen, glücklich werden\n\n\nCode anzeigen\n\n\n# load libraries\nlibrary(stringr)\n\n# read html\nhtml &lt;- read_html(\"https://www.govdata.de/suche/daten/hundebiss-statistik-berlin\")\n\n# extract all links\nlinks &lt;- html |&gt; \n  html_elements(\"a\") |&gt; \n  html_attr(\"href\")\n\n# filter links if they end with \".csv\"\ncsv_links &lt;- links[str_detect(links, \".csv$\")]\n\n# download all csv files\nfor (u in csv_links) {\n  download.file(u, file.path(here::here(\"data/raw\"), basename(u)))\n}",
+    "crumbs": [
+      "02 Data"
+    ]
+  },
+  {
+    "objectID": "session_notes/02_data.html#übung-musik-us-charts",
+    "href": "session_notes/02_data.html#übung-musik-us-charts",
+    "title": "02 Data",
+    "section": "Übung: Musik – US-Charts",
+    "text": "Übung: Musik – US-Charts\nSeit 1958 veröffentlicht das US-Magazin “Billboard” jeden Dienstag die “beliebtesten” Songs – basierend auf Verkäufen, Airplay und Streaming der jeweiligen Erfassungswoche. Alle Top-Titel hat Chris Dalla Riva für seinen Blog und sein Buch zusammengetragen und freundlicherweise als Google-Tabelle veröffentlicht: Billboard Hot 100 Number Ones Database.\n→ Welche Geschichten lassen sich darin finden?\n\n\n\n\n\nEin Beispiel für eine Musik-Geschichte:\n\nThe Pudding, “Love Songs, RIP”",
+    "crumbs": [
+      "02 Data"
+    ]
+  },
+  {
+    "objectID": "session_notes/08_multimedia.html",
+    "href": "session_notes/08_multimedia.html",
+    "title": "08 Multimedia",
+    "section": "",
+    "text": "tbd",
+    "crumbs": [
+      "08 Multimedia"
+    ]
+  },
+  {
+    "objectID": "session_notes/03_research.html",
+    "href": "session_notes/03_research.html",
+    "title": "03 Research",
+    "section": "",
+    "text": "HinweisWas wir heute machen\n\n\n\n\nganz viele praktische Übungen: arbeiten mit Tabellen\nTabellenkalkulationsprogramme und Code\nRecherchewege und was zu beachten ist\nnochmal Daten im Browser anschauen",
+    "crumbs": [
+      "03 Research"
+    ]
+  },
+  {
+    "objectID": "session_notes/03_research.html#übung-wein",
+    "href": "session_notes/03_research.html#übung-wein",
+    "title": "03 Research",
+    "section": "Übung: Wein",
+    "text": "Übung: Wein\nDer brasilianische Informatik-Professor Rogério Xavier de Azambuja hat 2022 einen großen Datensatz erstellt mit Weinen und “Metadaten”, z.B. wie gern die Weine getrunken werden, woher sie kommen oder zu welchen Gerichten sie passen. Dieser Datensatz ist auf GitHub (kleinere Test-Version mit 100 Einträgen) oder in einem Google-Drive verfügbar. Zum Einstieg eignet sich diese csv-Datei.\n→ Was verraten uns die Daten über die Welt der Weine – und welcher wurde am besten bewertet?",
+    "crumbs": [
+      "03 Research"
+    ]
+  },
+  {
+    "objectID": "session_notes/10_text.html",
+    "href": "session_notes/10_text.html",
+    "title": "10 Text",
+    "section": "",
+    "text": "tbd",
+    "crumbs": [
+      "10 Text"
     ]
   },
   {
@@ -194,18 +374,68 @@
     ]
   },
   {
-    "objectID": "session_notes/2026-11-26_geodata.html",
-    "href": "session_notes/2026-11-26_geodata.html",
-    "title": "06 Geodata",
+    "objectID": "session_notes/01_tools.html",
+    "href": "session_notes/01_tools.html",
+    "title": "01 Tools",
     "section": "",
-    "text": "tbd",
+    "text": "HinweisWorum es heute geht\n\n\n\n\nTheorie:\n\nGrundprinzipien der Datenarbeit (Zeit- und Projektplanung)\n\nPraxis:\n\nTabellarische Dateiformate in Tabellenkalkulation laden und aufbereiten\nFragen an einen Datensatz entwickeln\n\nTechnik:\n\nDateiformate: csv\nTools: Tabellenkalkulation, Datawrapper\n\nDaten:\n\nHundebiss-Statistik Berlin",
     "crumbs": [
-      "06 Geodata"
+      "01 Tools"
     ]
   },
   {
-    "objectID": "session_notes/2027-01-21_conference.html",
-    "href": "session_notes/2027-01-21_conference.html",
+    "objectID": "session_notes/01_tools.html#storytelling-die-grundlagen",
+    "href": "session_notes/01_tools.html#storytelling-die-grundlagen",
+    "title": "01 Tools",
+    "section": "Storytelling – Die Grundlagen",
+    "text": "Storytelling – Die Grundlagen\n\n1. Was ist eine Geschichte?\nGute Frage, hierzu könnte man ein eigenes Studium machen. Oder man nimmt die Abkürzung und liest ein Buch wie beispielsweise “Storytelling” von Sven Preger, der vor allem Audio-Geschichten erzählt, z.B. für den Deutschlandfunk oder den WDR. Darin steht:\n“Eine Geschichte besteht in aller Regel aus drei Basis-Elementen: eine aktiv-handelnde Person, ein konkretes Ziel und (etliche) Widerstände.\nEs gibt viele Möglichkeiten, diese Basis-Elemente zu strukturieren. In der Erzähltheorie gibt es verschiedene Modelle, wie Handlungen strukturiert sein können. Ganz klassisch, wie in den Dramen von Goethe und Schiller lernt man in der Schule oft den Aufbau, der sich bis auf Sophokles im antiken Griechenland zurückführen lässt: auslösendes Moment im ersten Akt, Zuspitzung des Konflikts im zweiten Akt, Herausforderung im dritten, Höhepunkt im vierten und dann die Auflösung im fünften Akt. Hier eine Abbildung aus einem mehr oder weniger zufällig ausgewählten Lehrbuch (Harzer 2017, 197):\n\n\n\n\n\nInsbesondere in der Filmindustrie ist mittlerweile aber auch das Konzept der “Heldenreise” verbreitet, hier dargestellt von Sven Preger in seinem Buch “Storytelling” (S. 74):\n\nDas ist natürlich ganz schön detailliert und komplex. Um die eigene Geschichte zu strukturieren, schlägt Sven Preger deshalb, kurz und prägnant, einen Erzählsatz vor:\n\n“A (der Protagonist) will B (seine Absicht/sein Ziel), weil er C (die Motivation), stößt aber auf D (Hindernisse). Diese Hindernisse muss der Protagonist überwinden, oder es zumindest versuchen. Der Erzählsatz ist damit der Kompass, an dem sich die Geschichte ausrichtet.”\n\n\n\n2. Was ist eine Nachricht?\nJetzt soll eine Geschichte ja in unserem Fall nicht fiktional sein, sondern vor allem Wissen vermitteln. Aber was ist überhaupt relevant, und damit vermittelnswert?\nIm Journalismus gibt es unterschiedliche Darstellungsformen. Grob unterteilt man in informierende und meinungsäußernde Formen. Informierend sind Nachrichten, Reportagen, Interviews oder Korrespondentenberichte. Meinungsäußernd ist zum Beispiel der Kommentar.\nEine Nachricht sollte möglichst viele der sieben wichten Fragen beantworten – diese können wir verwenden, um Fragen an unsere Daten zu entwickeln:\n\nWer? (Wer hat am meisten…? Wer hat am wenigsten…?)\nWas? (Was ist anders als vielleicht angenommen?)\nWo? (Wo häufen sich die Ereignisse?)\nWann? (Wann hat sich etwas verändert? Wie hat sich etwas entwickelt?)\nWie? (Wie hängen x und y zusammen?)\n(Warum?)\nWoher? (Woher kommen die Daten? Wer hat sie mit welchem Interesse erhoben?)\n\n(siehe Einführung in den praktischen Journalismus)\n\n\n\n\n\n\nHinweisPraktische Probe, ob eine Nachricht relevant ist\n\n\n\nDer “Küchenzuruf”: Eine Zusammenfassung der zentralen Aussage in maximal zwei Sätzen. Der Begriff wurde vom Stern-Redakteur Henri Nannen geprägt und durch eine beispielhafte Situation erklärt, in der ein gewisser Hans im Esszimmer den ‚Stern‘ liest, während „Frau Grete“ in der Küche „sich die Schürze umbindet, um sich für den Abwasch vorzubereiten“. Nach „beendigter Lektüre“ ruft Hans seiner Grete in die Küche zu: „Mensch Grete, die in Bonn spinnen komplett! Die wollen schon wieder die Steuern erhöhen!“\nDas würde man heute hoffentlich anders erklären, aber das Prinzip bleibt das gleiche:\n“Hey, hast du schon gehört? …!”",
+    "crumbs": [
+      "01 Tools"
+    ]
+  },
+  {
+    "objectID": "session_notes/01_tools.html#grundprinzipien-der-datenarbeit",
+    "href": "session_notes/01_tools.html#grundprinzipien-der-datenarbeit",
+    "title": "01 Tools",
+    "section": "Grundprinzipien der Datenarbeit",
+    "text": "Grundprinzipien der Datenarbeit\n\n\n\n\n\n\nWir verändern niemals Originaldaten.\nWir arbeiten möglichst nachvollziehbar, also möglichst nah am Original.\nWir dokumentieren unsere Arbeitsschritte, um sie reproduzieren zu können.\n\n\n→ Wir rechnen also mit Fehlern und arbeiten so, dass wir sie finden und korrigieren können.\n\n\nDas Ding mit der Objektivität…\nDie Vorstellung, Journalismus müsse “neutral” sein, ist weit verbreitet. Tatsächlich steht im Medienstaatsvertrag aber kein Wort von Neutralität in Bezug auf den Journalismus. Stattdessen sind die öffentlich-rechtlichen Medienanstalten verpflichtet zur “unabhängigen, sachlichen, wahrheitsgemäßen und umfassenden Information und Berichterstattung”. (Kann man nachlesen oder in sechs Minuten hier nachhören.)\nEin verbreitetes Zitat stammt von dem Fernseh-Journalisten Hanns Joachim Friedrichs: “Einen guten Journalisten erkennt man daran, dass er sich nicht gemein macht mit einer Sache, auch nicht mit einer guten Sache.” Das kann ohne Kontext aber leicht missverstanden werden und wird immer wieder diskutiert. Die beste Einordnung liefert ein Text von Uebermedien. Der Kern: Journalist*innen müssen berichten über alles, was in der Welt passiert. Und dürfen sich davon nicht überrollen lassen. Sonst könnten sie ihren Job nicht machen.\nWie sich Journalist*innen, insbesondere im öffentlich-rechtlichen Rundfunk, äußern dürfen, wird immer wieder angegriffen. Aktuell beispielsweise in Bayern mit Reformplänen für ein neues Rundfunkgesetz. Das will unter anderem im Prinzip eine “Informationsquote” fürs Fernsehen vorschreiben. Aber auch die Zivilgesellschaft soll sich möglichst nicht “politisch” äußern – das Demokratieförderprogramm soll gerade unter Leitung von Ministerin Karin Prien “in die Mitte” gerückt werden. Hier gut erklärt in einem Artikel der Zeit. Was bleibt: Alleine die permanente Unterstellung, dass Institutionen, die sich für ein vielfältiges und friedliches Miteinander einsetzen, “links” sind, verunsichert.\nUmso wichtiger ist gute Arbeit – und erklären, was gute Arbeit ist. Im Kontext von Daten heißt das:\n\n\n\n\n\n\nHinweisLeitlinien\n\n\n\nEs gibt viele allgemein akzeptierte Regeln für zuverlässige Recherche. Hier sind ein paar:\n\nBemühe dich, alle relevanten Quellen zu finden.\nLasse keine Quelle unter den Tisch fallen, nur weil sie etwas anderes behauptet, als du dir erhofft hast.\nMache deinen Quellen transparent.\nZitiere korrekt und ohne Aussagen aus dem Kontext zu reißen.\nFormuliere deine Erkenntnisse so deutlich und konkret wie möglich.\nWeise ehrlich darauf hin, was du nicht herausfinden konntest.\nLasse einen unabhängigen Experten über deine Arbeit schauen, bevor du sie publizierst.\n\n(vgl. Sengers und Hunter 2018, 20f)",
+    "crumbs": [
+      "01 Tools"
+    ]
+  },
+  {
+    "objectID": "session_notes/01_tools.html#wie-plane-ich-ein-datenprojekt",
+    "href": "session_notes/01_tools.html#wie-plane-ich-ein-datenprojekt",
+    "title": "01 Tools",
+    "section": "Wie plane ich ein Datenprojekt?",
+    "text": "Wie plane ich ein Datenprojekt?\n\n\n\n\n\n\nBeispielablauf\n\nIdee: Irgendjemand hat eine Idee…\nDatenrecherche: Welche Daten gibt es?\nQuellenkritik: Was können die Daten sagen, was nicht?\nHypothesen finden: “Drehbuch der Recherche”\nDaten analysieren: Hypothesen prüfen\nDaten einordnen lassen: Expert*innen suchen, Interviews und Hintergrundgespräche führen\nVeröffentlichung planen: Grafiken entwerfen, texten\nErgebnisse verifizieren: mindestens 4-Augen-Check",
+    "crumbs": [
+      "01 Tools"
+    ]
+  },
+  {
+    "objectID": "session_notes/01_tools.html#übung-hundebiss-statistik-berlin-2024",
+    "href": "session_notes/01_tools.html#übung-hundebiss-statistik-berlin-2024",
+    "title": "01 Tools",
+    "section": "🏋 Übung: Hundebiss-Statistik Berlin 2024",
+    "text": "🏋 Übung: Hundebiss-Statistik Berlin 2024\n\n\n\n\n\n“Gestern hat ein Hund einen Menschen schwer verletzt. Passiert sowas eigentlich öfter?”\n\n1. 🔍 Datenrecherche: Welche Daten gibt es?\n\n\nSuchtipps anzeigen\n\n\nSuchmaschine → Website Berlin\ngovdata.de → Datensatz zum Download\n\n\n\nWir mögen CSV-Dateien\n\ngrößter Vorteil: klein\nsehr schlicht, können eigentlich alle Programme öffnen\nNachteil: speichern keinen Kontext\n\n\n\n\n2. 📐 Quellenkritik: Was können die Daten sagen, was nicht?\n\nWas sind die aktuellsten verfügbaren Daten – in welchen Zyklen werden frische Daten veröffentlicht?\nKönnte es ein, dass bis zur geplanten Veröffentlichung aktualisierte Daten bereitstehen?\nWie zuverlässig sind die Daten – kommen sie möglichst direkt von der Erhebungsstelle?\nWas wissen wir über die Daten – gibt es Kontext-Informationen?\n\n\n\n3. 🤔 Hypothesen finden: “Drehbuch der Recherche”\n\nWelche Hunde haben die meisten Menschen verletzt?\nWelche Hunde haben im Verhältnis zu allen Menschen, die sie verletzt haben, die meisten Menschen schwer verletzt?\nWelche Hunde, die nicht als gefährlich gelten, haben mehr Menschen verletzt, als solche, die als gefährlich gelten?\n\n\n\n4. 🛠 Daten analysieren: Hypothesen prüfen\n\nHier: Summen bilden, Anteile ausrechnen\n\n\n\n5. 💬 Daten einordnen lassen: Interviews & Hintergrund\n\nGibt es einen Kontakt zur datenveröffentlichenden Stelle – wer ist fachlich zuständig?\nWelche Expert*innen beschäftigen sich noch mit den Daten und können in einem Hintergrundgespräch die Methodik einordnen?\n\n\n\n6. ✍️ Veröffentlichung planen: Grafiken entwerfen, texten\n\nWas ist interessant?\nDie richtige Grafik zur Aussage finden: \n\n🔗 The Visual Vocabulary, developed and published by Financial Times (FT)\n🔗 Datawrapper: “A friendly guide to choosing a chart type”\n🔗 Storytelling with Data: “SWD Chart Guide”\n\nEmpfehlung für Visualisierungen: Datawrapper\n\n\n\n7. 👀 Ergebnisse verifizieren: mindestens 4-Augen-Check\n\nAussagen auf Plausibilität prüfen\ndokumentierte Schritte nachvollziehen",
+    "crumbs": [
+      "01 Tools"
+    ]
+  },
+  {
+    "objectID": "session_notes/01_tools.html#langeweile",
+    "href": "session_notes/01_tools.html#langeweile",
+    "title": "01 Tools",
+    "section": "Langeweile?",
+    "text": "Langeweile?\n\nWeiterlesen / -hören\n\nStorytelling:\n\nSven Preger (2024): “Geschichten erzählen : Storytelling für Radio und Podcast”\nBR kontrovers (2025): “Bauen im Überschwemmungsgebiet, Unterwegs mit der Dorfpolizei und mehr”\n\nDatenjournalismus:\n\nChristina Elmer, Lorenz Matzat (Hrsg.): “Handbuch Daten und KI im Journalismus”\n\nJournalismus allgemein:\n\nGabriele Hooffacker, Klaus Meier (2026): “La Roches Einführung in den praktischen Journalismus”\nMaria Ressa (2022): “How to stand up to a dictator”\nPodcast: Anja Reschke im Hotel Matze (2025): “Welche Aufgabe hat der Journalismus”\n\n\n\n\nAusprobieren\n\nimmer nett: Was waren die häufigsten Vornamen, z.B. in Rostock oder Berlin",
+    "crumbs": [
+      "01 Tools"
+    ]
+  },
+  {
+    "objectID": "session_notes/12_conference.html",
+    "href": "session_notes/12_conference.html",
     "title": "12 Conference",
     "section": "",
     "text": "tbd",
@@ -214,118 +444,8 @@
     ]
   },
   {
-    "objectID": "session_notes/2027-01-14_database.html",
-    "href": "session_notes/2027-01-14_database.html",
-    "title": "11 Database",
-    "section": "",
-    "text": "tbd",
-    "crumbs": [
-      "11 Database"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-10-29_data.html",
-    "href": "session_notes/2026-10-29_data.html",
-    "title": "02 Data",
-    "section": "",
-    "text": "Theorie:\n\nWiederholung Grundprinzipien der Datenarbeit (Zeit- und Projektplanung)\nDatenquellen, Lizenzen & Open Data\n\nPraxis:\n\nTabelle aus PDF extrahieren\n\nTechnik:\n\nDateiformate: Tabellen in PDF & html\nTools: Tabula, Developertools\n\nDaten:\n\nHundebiss-Statistik Berlin & Rheinland-Pfalz :::",
-    "crumbs": [
-      "02 Data"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-10-29_data.html#worum-es-heute-geht",
-    "href": "session_notes/2026-10-29_data.html#worum-es-heute-geht",
-    "title": "02 Data",
-    "section": "",
-    "text": "Theorie:\n\nWiederholung Grundprinzipien der Datenarbeit (Zeit- und Projektplanung)\nDatenquellen, Lizenzen & Open Data\n\nPraxis:\n\nTabelle aus PDF extrahieren\n\nTechnik:\n\nDateiformate: Tabellen in PDF & html\nTools: Tabula, Developertools\n\nDaten:\n\nHundebiss-Statistik Berlin & Rheinland-Pfalz :::",
-    "crumbs": [
-      "02 Data"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-10-29_data.html#beispiel-warum-sich-immer-mehr-menschen-krankmelden",
-    "href": "session_notes/2026-10-29_data.html#beispiel-warum-sich-immer-mehr-menschen-krankmelden",
-    "title": "02 Data",
-    "section": "Beispiel: “Warum sich immer mehr Menschen krankmelden”",
-    "text": "Beispiel: “Warum sich immer mehr Menschen krankmelden”\nvon Sophie Menner, Julia Barthel, Kirsten Girschick, Josef Schön\nbr24.de / tagesschau.de\n\n\n\n\n\n\n\n\n\n\n\nWarnungWie lange dauert’s denn nun?\n\n\n\nInoffizielle Faustregel 😉: Doppelt so lange, wie du denkst + 1 Tag.",
-    "crumbs": [
-      "02 Data"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-10-29_data.html#datenquellen",
-    "href": "session_notes/2026-10-29_data.html#datenquellen",
-    "title": "02 Data",
-    "section": "Datenquellen",
-    "text": "Datenquellen\n\n\n\n\n\n\nStatistisches Bundesamt\nStatistische Landesämter\ngovdata.de – Daten von Behörden, Kommunen, etc.\nDrucksachen Bundestag\nGoogle Dataset Search",
-    "crumbs": [
-      "02 Data"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-10-29_data.html#wo-kann-man-nach-daten-stöbern",
-    "href": "session_notes/2026-10-29_data.html#wo-kann-man-nach-daten-stöbern",
-    "title": "02 Data",
-    "section": "Wo kann man nach Daten stöbern?",
-    "text": "Wo kann man nach Daten stöbern?\n\n\n\n\n\n\n“Data Is Plural”, leider eingestellter Podcast + Newsletter, Archiv\nGitHub, z.B. Suche nach “awesome dataset”\nTidyTuesday, wöchentliche Challenge, die sich vor allem auf R bezieht\nkaggle as as very popular platform for data science (but I don’t like it, to me it seems often a bit… contextless?)\nreddit\nOur World in Data\ninternational / Ländervergleich: generell UN-Daten\n\nWeltgesundheitsorganisation WHO\nHumanitäre Daten der UN-Organisation OCHA\n\n\n\nWelche Daten dürfen wir benutzen?\n“Open Data” ist ein feststehender Begriff seit vielen Jahren. In Deutschland gibt es dafür verschiedenste Regelungen, aber keine umfassende Verpflichtung, dass öffentliche Einrichtungen offene Daten verfügbar machen müssen. Dabei bedeutet das, dass man Daten frei nutzen kann, ohne weitere Einschränkungen:\n\n“Open means anyone can freely access, use, modify, and share for any purpose (subject, at most, to requirements that preserve provenance and openness).”\nhttps://opendefinition.org/\n\nIn der Praxis ist das in Deutschland oft anders umgesetzt und die datenveröffentlichende Stelle verlangt ihre Nennung. Das regelt die jeweilige Lizenz:\n\n“Gemeinfreiheit” CCO\nCC BY 4.0\n“Datenlizenz Deutschland” BY, Zero\n\ngovdata.de rät zu CC-Lizenzen",
-    "crumbs": [
-      "02 Data"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-10-29_data.html#übung-hundebiss-statistik-rheinland-pfalz-2024",
-    "href": "session_notes/2026-10-29_data.html#übung-hundebiss-statistik-rheinland-pfalz-2024",
-    "title": "02 Data",
-    "section": "🏋 Übung: Hundebiss-Statistik Rheinland-Pfalz 2024",
-    "text": "🏋 Übung: Hundebiss-Statistik Rheinland-Pfalz 2024\n\n\nSuchtipps anzeigen\n\n\nGoogle-Suche: “innenministerium rheinland pfalz hund filetype:pdf 2024”\n🔗\n\n\n\n\nBeispiel-Bericht anzeigen\n\n“Zahl der Verletzten durch Hundebisse in Berlin zurückgegangen” rbb24.de",
-    "crumbs": [
-      "02 Data"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-10-29_data.html#tools-um-tabellen-aus-pdfs-zu-extrahieren",
-    "href": "session_notes/2026-10-29_data.html#tools-um-tabellen-aus-pdfs-zu-extrahieren",
-    "title": "02 Data",
-    "section": "Tools, um Tabellen aus PDFs zu extrahieren",
-    "text": "Tools, um Tabellen aus PDFs zu extrahieren\n\ntabula Download oder gehostet (öffentlich!!)\nmit der Programmiersprache Python: camelot / excalibur\nfür komplexere Dokumente, Python-Kenntnisse nötig: docling",
-    "crumbs": [
-      "02 Data"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-10-29_data.html#wie-finde-ich-tools",
-    "href": "session_notes/2026-10-29_data.html#wie-finde-ich-tools",
-    "title": "02 Data",
-    "section": "Wie finde ich Tools?",
-    "text": "Wie finde ich Tools?\n\nalternativeto.net: Einstellungen: “Open Source” + eigenes Betriebssystem\ngithub.com: Code-Plattform (gehört Microsoft), die kuratierte “awesome”-Listen hat, z.B. https://github.com/topics/awesome-list\nabgucken bei anderen:\n\nDeutsche Welle Datenteam,\nBayerische Digitalagentur Byte Bayern\n30DayMapChallenge, 30DayChartChallenge",
-    "crumbs": [
-      "02 Data"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-10-29_data.html#übung-hundebiss-statistik-berlin-über-die-jahre",
-    "href": "session_notes/2026-10-29_data.html#übung-hundebiss-statistik-berlin-über-die-jahre",
-    "title": "02 Data",
-    "section": "🏋 Übung: Hundebiss-Statistik Berlin über die Jahre",
-    "text": "🏋 Übung: Hundebiss-Statistik Berlin über die Jahre\n\n\n\n\n\nWir erinnern uns: Auf govdata.de gab es Datensätze bis 2016 zurück…\nHerausforderungen: - wir müssen die alle runterladen (= scraping) - idealerweise brauchen wir das in einer Datei (= coding)\n\nSchritt 1: Links zu csv-Dateien sammeln\n\nBrowser öffnen + Developer-Tools ausklappen (Win/Linux: Ctrl + Shift + I or F12; macOS: Cmd + Opt + I)\nGanz links in der Ecke auf das Icon mit Rechteck und Cursor klicken (Win/Linux: Ctrl + Shift + C; macOS: Cmd + Opt + C)\njetzt zu einem csv-Button navigieren und anklicken\n\n\n\nSchritt 3: R installieren\nR-Download\n\n\nSchritt 4: RStudio installieren\nRStudio-Download\n\n\nSchritt 5: R-Projekt anlegen\nEmpfehlung für eine Ordnerstruktur:\n├── code\n├── data\n│   ├── raw\n│   ├── helpers\n│   ├── processed\n│   └── final\n└── report\n    ├── img\n    └── docs\nanlegen:\n\nAnwendung “Terminal” suchen → öffnen\nein paar Befehle ausprobieren:\n\n\nls -l listet alle Ordner und Dateien auf, mit ein paar Metadaten\ncd /hier/ein/pfad/zum/ordner springt zu einem Ordner\npwd zeigt an, in welchem Ordner man sich gerade befindet\nalle Ordner wie oben anlegen: 🪄\n\nmkdir -p code data/raw data/helpers data/processed data/final report/img report/docs\n\n\nSchritt 6: Code kopieren, ausführen, glücklich werden\n\n\nCode anzeigen\n\n\n# load libraries\nlibrary(stringr)\n\n# read html\nhtml &lt;- read_html(\"https://www.govdata.de/suche/daten/hundebiss-statistik-berlin\")\n\n# extract all links\nlinks &lt;- html |&gt; \n  html_elements(\"a\") |&gt; \n  html_attr(\"href\")\n\n# filter links if they end with \".csv\"\ncsv_links &lt;- links[str_detect(links, \".csv$\")]\n\n# download all csv files\nfor (u in csv_links) {\n  download.file(u, file.path(here::here(\"data/raw\"), basename(u)))\n}",
-    "crumbs": [
-      "02 Data"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-10-29_data.html#übung-musik-us-charts",
-    "href": "session_notes/2026-10-29_data.html#übung-musik-us-charts",
-    "title": "02 Data",
-    "section": "Übung: Musik – US-Charts",
-    "text": "Übung: Musik – US-Charts\nSeit 1958 veröffentlicht das US-Magazin “Billboard” jeden Dienstag die “beliebtesten” Songs – basierend auf Verkäufen, Airplay und Streaming der jeweiligen Erfassungswoche. Alle Top-Titel hat Chris Dalla Riva für seinen Blog und sein Buch zusammengetragen und freundlicherweise als Google-Tabelle veröffentlicht: Billboard Hot 100 Number Ones Database.\n→ Welche Geschichten lassen sich darin finden?\n\n\n\n\n\nEin Beispiel für eine Musik-Geschichte:\n\nThe Pudding, “Love Songs, RIP”",
-    "crumbs": [
-      "02 Data"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-10-15_intro.html",
-    "href": "session_notes/2026-10-15_intro.html",
+    "objectID": "session_notes/00_intro.html",
+    "href": "session_notes/00_intro.html",
     "title": "00 Intro",
     "section": "",
     "text": "Wir lernen mit vielen praktischen Übungen und kompaktem theoretischem Input, wie man Geschichten in Daten findet. Dazu lernen wir unsere Rechner und das Internet besser kennen. Insbesondere schauen wir uns an, wie und wo man Daten findet, wie man eigene Datensätze erstellt und wie man Erkenntnisse aus Daten kommuniziert.\nWichtig: Wir versuchen uns auch an Visualisierungen. Weil es dazu aber viele andere Kurse gibt, konzentrieren wir uns darauf, die richtige Visualisierung auszuwählen und zu lernen, wie wir Daten dafür strukturieren.\n\n\n\n\n\n🌍 Das Wissen ist da – ich helfe euch dabei, es zu verstehen und anwenden zu können.\n🪑 Die Idee: Wir nutzen die Zeit im Seminarraum möglichst gut, damit ihr rausgeht und die Grundlagen sicher beherrscht.\n🚀 Wer mehr will: Ich empfehle euch Ressourcen und Material, um noch tiefer einzusteigen.",
@@ -334,8 +454,8 @@
     ]
   },
   {
-    "objectID": "session_notes/2026-10-15_intro.html#was-machen-wir-in-diesem-seminar",
-    "href": "session_notes/2026-10-15_intro.html#was-machen-wir-in-diesem-seminar",
+    "objectID": "session_notes/00_intro.html#was-machen-wir-in-diesem-seminar",
+    "href": "session_notes/00_intro.html#was-machen-wir-in-diesem-seminar",
     "title": "00 Intro",
     "section": "",
     "text": "Wir lernen mit vielen praktischen Übungen und kompaktem theoretischem Input, wie man Geschichten in Daten findet. Dazu lernen wir unsere Rechner und das Internet besser kennen. Insbesondere schauen wir uns an, wie und wo man Daten findet, wie man eigene Datensätze erstellt und wie man Erkenntnisse aus Daten kommuniziert.\nWichtig: Wir versuchen uns auch an Visualisierungen. Weil es dazu aber viele andere Kurse gibt, konzentrieren wir uns darauf, die richtige Visualisierung auszuwählen und zu lernen, wie wir Daten dafür strukturieren.\n\n\n\n\n\n🌍 Das Wissen ist da – ich helfe euch dabei, es zu verstehen und anwenden zu können.\n🪑 Die Idee: Wir nutzen die Zeit im Seminarraum möglichst gut, damit ihr rausgeht und die Grundlagen sicher beherrscht.\n🚀 Wer mehr will: Ich empfehle euch Ressourcen und Material, um noch tiefer einzusteigen.",
@@ -344,18 +464,18 @@
     ]
   },
   {
-    "objectID": "session_notes/2026-10-15_intro.html#semesterplan",
-    "href": "session_notes/2026-10-15_intro.html#semesterplan",
+    "objectID": "session_notes/00_intro.html#semesterplan",
+    "href": "session_notes/00_intro.html#semesterplan",
     "title": "00 Intro",
     "section": "Semesterplan",
-    "text": "Semesterplan\n\n\n\nDatum\nTopic\n\n\n\n\n15.10.2026\nEinführung\n\n\n22.10.2026\nWorkflow & Werkzeuge\n\n\n29.10.2026\nIch habe Daten, was jetzt?\n\n\n05.11.2026\nIch habe eine Frage, aber keine Daten – was jetzt?\n\n\n12.11.2026\nWie funktionieren Terminal & Server\n\n\n19.11.2026\nRaum für eigene Ideen\n\n\n26.11.2026\nArbeit mit Kartendaten\n\n\n03.12.2026\nElemente des Storytelling\n\n\n10.12.2026\nBild und Text, Audio und Video als Datenquelle\n\n\n17.12.2026\nEigene Ideen umsetzen\n\n\n07.01.2027\nTexten in und um Grafiken herum\n\n\n14.01.2027\nWie funktionieren Datenbanken\n\n\n21.01.2027\nNIAM\n\n\n28.01.2027\ntba\n\n\n04.02.2027\ntba\n\n\n11.02.2027\ntba",
+    "text": "Semesterplan\n\n\n\nDatum\nTopic\n\n\n\n\n15.10.2026\nEinführung\n\n\n22.10.2026\nWorkflow & Werkzeuge\n\n\n29.10.2026\nIch habe Daten, was jetzt?\n\n\n05.11.2026\nIch habe eine Frage, aber keine Daten – was jetzt?\n\n\n12.11.2026\nWie funktionieren Terminal & Server\n\n\n03.12.2026\nRaum für eigene Ideen\n\n\n10.12.2026\nArbeit mit Kartendaten\n\n\n17.12.2026\nElemente des Storytelling\n\n\n07.01.2026\nBild und Text, Audio und Video als Datenquelle\n\n\n14.01.2026\nEigene Ideen umsetzen\n\n\n21.01.2027\nTexten in und um Grafiken herum\n\n\n28.01.2027\nWie funktionieren Datenbanken\n\n\n21.01.2027\nNIAM\n\n\n28.01.2027\ntba\n\n\n04.02.2027\ntba\n\n\n11.02.2027\ntba",
     "crumbs": [
       "00 Intro"
     ]
   },
   {
-    "objectID": "session_notes/2026-10-15_intro.html#eckpunkte-erwartungen",
-    "href": "session_notes/2026-10-15_intro.html#eckpunkte-erwartungen",
+    "objectID": "session_notes/00_intro.html#eckpunkte-erwartungen",
+    "href": "session_notes/00_intro.html#eckpunkte-erwartungen",
     "title": "00 Intro",
     "section": "Eckpunkte – Erwartungen",
     "text": "Eckpunkte – Erwartungen\nIn der Einführungssitzung haben wir darüber gesprochen, was ihr euch wünscht – daran werde ich das Angebot ausrichten.",
@@ -364,458 +484,43 @@
     ]
   },
   {
-    "objectID": "session_notes/2026-12-10_multimedia.html",
-    "href": "session_notes/2026-12-10_multimedia.html",
-    "title": "08 Multimedia",
-    "section": "",
-    "text": "tbd",
-    "crumbs": [
-      "08 Multimedia"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-05_research.html#übung-musik-us-charts",
-    "href": "session_notes/2026-11-05_research.html#übung-musik-us-charts",
-    "title": "03 Research",
-    "section": "Übung: Musik – US-Charts",
-    "text": "Übung: Musik – US-Charts\nSeit 1958 veröffentlicht das US-Magazin “Billboard” jeden Dienstag die “beliebtesten” Songs – basierend auf Verkäufen, Airplay und Streaming der jeweiligen Erfassungswoche. Alle Top-Titel hat Chris Dalla Riva für seinen Blog und sein Buch zusammengetragen und freundlicherweise als Google-Tabelle veröffentlicht: Billboard Hot 100 Number Ones Database.",
-    "crumbs": [
-      "03 Research"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-05_research.html#datenquellen",
-    "href": "session_notes/2026-11-05_research.html#datenquellen",
-    "title": "03 Research",
-    "section": "Datenquellen",
-    "text": "Datenquellen\n\n\n\n\n\n\nStatistisches Bundesamt\nStatistische Landesämter\ngovdata.de – Daten von Behörden, Kommunen, etc.\nDrucksachen Bundestag\nGoogle Dataset Search\n\n\nWelche Daten dürfen wir benutzen?\n“Open Data” ist ein feststehender Begriff seit vielen Jahren. In Deutschland gibt es dafür verschiedenste Regelungen, aber keine umfassende Verpflichtung, dass öffentliche Einrichtungen offene Daten verfügbar machen müssen. Dabei bedeutet das, dass man Daten frei nutzen kann, ohne weitere Einschränkungen:\n\n“Open means anyone can freely access, use, modify, and share for any purpose (subject, at most, to requirements that preserve provenance and openness).”\nhttps://opendefinition.org/\n\nIn der Praxis ist das in Deutschland oft anders umgesetzt und die datenveröffentlichende Stelle verlangt ihre Nennung. Das regelt die jeweilige Lizenz:\n\n“Gemeinfreiheit” CCO\nCC BY 4.0\n“Datenlizenz Deutschland” BY, Zero\n\ngovdata.de rät zu CC-Lizenzen",
-    "crumbs": [
-      "03 Research"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-05_research.html#beispiel-freie-plätze-sind-rar-die-lage-in-bayerischen-frauenhäusern",
-    "href": "session_notes/2026-11-05_research.html#beispiel-freie-plätze-sind-rar-die-lage-in-bayerischen-frauenhäusern",
-    "title": "03 Research",
-    "section": "Beispiel: “Freie Plätze sind rar: Die Lage in bayerischen Frauenhäusern”",
-    "text": "Beispiel: “Freie Plätze sind rar: Die Lage in bayerischen Frauenhäusern”\n2026: br24.de + CORRECTIV.Lokal → ndr.de, KATAPULT Sachsen, SWR…\n2023: correctiv.org\n\n\n\n\n\n→ Original-Website: frauenhaus-suche.de",
-    "crumbs": [
-      "03 Research"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-05_research.html#übung-defekte-aufzüge-rolltreppen-in-münchen",
-    "href": "session_notes/2026-11-05_research.html#übung-defekte-aufzüge-rolltreppen-in-münchen",
-    "title": "03 Research",
-    "section": "Übung: Defekte Aufzüge / Rolltreppen in München",
-    "text": "Übung: Defekte Aufzüge / Rolltreppen in München\n\n\n\n\n\nWebsite der Münchner Verkehrsgesellschaft MVG\nSchritt 1: Was wünscht sich die Website-Betreiberin – was dürfen wir automatisiert auslesen? → robots.txt\nSchritt 2: Wir schauen uns um: Was brauchen wir? → Developer-Tools öffnen (Rechtsklick oder Tastenkombination, je nach Browser + Betriebssystem) → Tipp: Interessant ist oft “Network → XHR”.\n\n\n\n\n\n\nHinweisWas ist XHR?\n\n\n\nWebseiten bestehen technisch aus HTML-Code. Hier haken “echte Programmierer” gern ein und korrigieren: HTML ist aber nur eine Auszeichnungssprache, das hat nichts mit Code zu tun.\nStimmt: HTML heißt HyperTextMarkupLanguage und kann vor allem verschiedene Elemente auf einer Website darstellen: Eine Überschrift auf dem höchsten Level wird markiert mit &lt;h1&gt; am Anfang und &lt;/h1&gt; am Ende, eher eine Unterüberschrift mit &lt;h2&gt; und &lt;/h2&gt;, eine Unterunterüberschrift mit &lt;h3&gt; und &lt;/h3&gt; und so weiter…\nLinks sind oft interessant, die sind gekennzeichnet mit &lt;a href=\"https://example.com\"&gt;Hier klicken&lt;/a&gt;. Hier klicken steht dann in Link-Formatierung auf der Website. Der Teil in Anführungszeichen hinter href= ist die URL, wo man hingeleitet wird.\nWenn jetzt eine Website was “können” soll, sich also anpassen oder Daten laden, dann nutzt man dafür JavaScript. Das ist eine Programmiersprache, die beispielsweise “wenn, dann…”-Befehle ausführen kann: “Wenn drei Sekunden vorbei sind, dann zeigst du ein neues Bild an, lieber Browser.” Oder eben: “Wenn dieser Code geladen wird, dann hole bitte die Daten im Hintergrund von folgender Website.”\nUnd solche Daten werden dann im Hintergrund übertragen, ohne dass die Website neu geladen werden muss, mittels eines “XHR”, oder ausgeschrieben “XMLHttpRequest”. Der Server bekommt also eine Anfrage: Ey, gib mal Daten. Und zwar in verschiedenen Formaten, XML steht im Namen, kann aber auch JSON sein.\n\n\nSchritt 3: Wir schauen uns die reinen Daten im Rohformat “JSON” an: Schnittstelle\nSchritt 4: Wir speichern uns die Daten ab, um sie lokal weiterzuverarbeiten.\n\n\nR-Code ausklappen\n\n\nlibrary(jsonlite)\nlibrary(rrapply)\n\nx &lt;- fromJSON(\"https://www.mvg.de/.rest/mvgZoom/api/stations\", simplifyVector = FALSE)\n\ndf &lt;- x |&gt; \n  rrapply(how=\"melt\")",
-    "crumbs": [
-      "03 Research"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-05_research.html#übung-drogerie-produkte",
-    "href": "session_notes/2026-11-05_research.html#übung-drogerie-produkte",
-    "title": "03 Research",
-    "section": "Übung: Drogerie-Produkte",
-    "text": "Übung: Drogerie-Produkte\nWie viel kosten 100ml Sonnencreme im Durchschnitt und was ist der niedrigste Preis für 100ml Sonnencreme?\n\n\n\n\n\n\n\nCode anzeigen\n\nurl &lt;- \"https://product-search.services.dmtech.com/de/search/crawl?query=Gesicht&allCategories.id=020401&pageSize=30&searchType=editorial-search&sort=editorial_relevance&type=search-static&enablePharmacy=true\"\nx &lt;- fromJSON(url, simplifyVector = FALSE)\n\ndf &lt;- x |&gt; \n  rrapply(how=\"melt\")",
-    "crumbs": [
-      "03 Research"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-05_research.html#übung-wein",
-    "href": "session_notes/2026-11-05_research.html#übung-wein",
-    "title": "03 Research",
-    "section": "Übung: Wein",
-    "text": "Übung: Wein\nDer brasilianische Informatik-Professor Rogério Xavier de Azambuja hat 2022 einen großen Datensatz erstellt mit Weinen und “Metadaten”, z.B. wie gern die Weine getrunken werden, woher sie kommen oder zu welchen Gerichten sie passen. Dieser Datensatz ist auf GitHub (kleinere Test-Version mit 100 Einträgen) oder in einem Google-Drive verfügbar. Zum Einstieg eignet sich diese csv-Datei.\n→ Was verraten uns die Daten über die Welt der Weine – und welcher wurde am besten bewertet?",
-    "crumbs": [
-      "03 Research"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-12_server.html#übung-musik-us-charts",
-    "href": "session_notes/2026-11-12_server.html#übung-musik-us-charts",
-    "title": "04 Server",
-    "section": "Übung: Musik – US-Charts",
-    "text": "Übung: Musik – US-Charts\nSeit 1958 veröffentlicht das US-Magazin “Billboard” jeden Dienstag die “beliebtesten” Songs – basierend auf Verkäufen, Airplay und Streaming der jeweiligen Erfassungswoche. Alle Top-Titel hat Chris Dalla Riva für seinen Blog und sein Buch zusammengetragen und freundlicherweise als Google-Tabelle veröffentlicht: Billboard Hot 100 Number Ones Database.",
-    "crumbs": [
-      "04 Server"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-12_server.html#datenquellen",
-    "href": "session_notes/2026-11-12_server.html#datenquellen",
-    "title": "04 Server",
-    "section": "Datenquellen",
-    "text": "Datenquellen\n\n\n\n\n\n\nStatistisches Bundesamt\nStatistische Landesämter\ngovdata.de – Daten von Behörden, Kommunen, etc.\nDrucksachen Bundestag\nGoogle Dataset Search\n\n\nWelche Daten dürfen wir benutzen?\n“Open Data” ist ein feststehender Begriff seit vielen Jahren. In Deutschland gibt es dafür verschiedenste Regelungen, aber keine umfassende Verpflichtung, dass öffentliche Einrichtungen offene Daten verfügbar machen müssen. Dabei bedeutet das, dass man Daten frei nutzen kann, ohne weitere Einschränkungen:\n\n“Open means anyone can freely access, use, modify, and share for any purpose (subject, at most, to requirements that preserve provenance and openness).”\nhttps://opendefinition.org/\n\nIn der Praxis ist das in Deutschland oft anders umgesetzt und die datenveröffentlichende Stelle verlangt ihre Nennung. Das regelt die jeweilige Lizenz:\n\n“Gemeinfreiheit” CCO\nCC BY 4.0\n“Datenlizenz Deutschland” BY, Zero\n\ngovdata.de rät zu CC-Lizenzen",
-    "crumbs": [
-      "04 Server"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-12_server.html#beispiel-freie-plätze-sind-rar-die-lage-in-bayerischen-frauenhäusern",
-    "href": "session_notes/2026-11-12_server.html#beispiel-freie-plätze-sind-rar-die-lage-in-bayerischen-frauenhäusern",
-    "title": "04 Server",
-    "section": "Beispiel: “Freie Plätze sind rar: Die Lage in bayerischen Frauenhäusern”",
-    "text": "Beispiel: “Freie Plätze sind rar: Die Lage in bayerischen Frauenhäusern”\n2026: br24.de + CORRECTIV.Lokal → ndr.de, KATAPULT Sachsen, SWR…\n2023: correctiv.org\n\n\n\n\n\n→ Original-Website: frauenhaus-suche.de",
-    "crumbs": [
-      "04 Server"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-12_server.html#übung-defekte-aufzüge-rolltreppen-in-münchen",
-    "href": "session_notes/2026-11-12_server.html#übung-defekte-aufzüge-rolltreppen-in-münchen",
-    "title": "04 Server",
-    "section": "Übung: Defekte Aufzüge / Rolltreppen in München",
-    "text": "Übung: Defekte Aufzüge / Rolltreppen in München\n\n\n\n\n\nWebsite der Münchner Verkehrsgesellschaft MVG\nSchritt 1: Was wünscht sich die Website-Betreiberin – was dürfen wir automatisiert auslesen? → robots.txt\nSchritt 2: Wir schauen uns um: Was brauchen wir? → Developer-Tools öffnen (Rechtsklick oder Tastenkombination, je nach Browser + Betriebssystem) → Tipp: Interessant ist oft “Network → XHR”.\n\n\n\n\n\n\nHinweisWas ist XHR?\n\n\n\nWebseiten bestehen technisch aus HTML-Code. Hier haken “echte Programmierer” gern ein und korrigieren: HTML ist aber nur eine Auszeichnungssprache, das hat nichts mit Code zu tun.\nStimmt: HTML heißt HyperTextMarkupLanguage und kann vor allem verschiedene Elemente auf einer Website darstellen: Eine Überschrift auf dem höchsten Level wird markiert mit &lt;h1&gt; am Anfang und &lt;/h1&gt; am Ende, eher eine Unterüberschrift mit &lt;h2&gt; und &lt;/h2&gt;, eine Unterunterüberschrift mit &lt;h3&gt; und &lt;/h3&gt; und so weiter…\nLinks sind oft interessant, die sind gekennzeichnet mit &lt;a href=\"https://example.com\"&gt;Hier klicken&lt;/a&gt;. Hier klicken steht dann in Link-Formatierung auf der Website. Der Teil in Anführungszeichen hinter href= ist die URL, wo man hingeleitet wird.\nWenn jetzt eine Website was “können” soll, sich also anpassen oder Daten laden, dann nutzt man dafür JavaScript. Das ist eine Programmiersprache, die beispielsweise “wenn, dann…”-Befehle ausführen kann: “Wenn drei Sekunden vorbei sind, dann zeigst du ein neues Bild an, lieber Browser.” Oder eben: “Wenn dieser Code geladen wird, dann hole bitte die Daten im Hintergrund von folgender Website.”\nUnd solche Daten werden dann im Hintergrund übertragen, ohne dass die Website neu geladen werden muss, mittels eines “XHR”, oder ausgeschrieben “XMLHttpRequest”. Der Server bekommt also eine Anfrage: Ey, gib mal Daten. Und zwar in verschiedenen Formaten, XML steht im Namen, kann aber auch JSON sein.\n\n\nSchritt 3: Wir schauen uns die reinen Daten im Rohformat “JSON” an: Schnittstelle\nSchritt 4: Wir speichern uns die Daten ab, um sie lokal weiterzuverarbeiten.\n\n\nR-Code ausklappen\n\n\nlibrary(jsonlite)\nlibrary(rrapply)\n\nx &lt;- fromJSON(\"https://www.mvg.de/.rest/mvgZoom/api/stations\", simplifyVector = FALSE)\n\ndf &lt;- x |&gt; \n  rrapply(how=\"melt\")",
-    "crumbs": [
-      "04 Server"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-12_server.html#übung-drogerie-produkte",
-    "href": "session_notes/2026-11-12_server.html#übung-drogerie-produkte",
-    "title": "04 Server",
-    "section": "Übung: Drogerie-Produkte",
-    "text": "Übung: Drogerie-Produkte\nWie viel kosten 100ml Sonnencreme im Durchschnitt und was ist der niedrigste Preis für 100ml Sonnencreme?\n\n\n\n\n\n\n\nCode anzeigen\n\nurl &lt;- \"https://product-search.services.dmtech.com/de/search/crawl?query=Gesicht&allCategories.id=020401&pageSize=30&searchType=editorial-search&sort=editorial_relevance&type=search-static&enablePharmacy=true\"\nx &lt;- fromJSON(url, simplifyVector = FALSE)\n\ndf &lt;- x |&gt; \n  rrapply(how=\"melt\")",
-    "crumbs": [
-      "04 Server"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-12_server.html#unterwegs-im-eigenen-computer",
-    "href": "session_notes/2026-11-12_server.html#unterwegs-im-eigenen-computer",
-    "title": "04 Server",
-    "section": "Unterwegs im eigenen Computer",
-    "text": "Unterwegs im eigenen Computer\nHier der Anleitung folgen und als zip-Ordner in den Seminarordner runterladen + speichern:\nCommandline Mystery: (https://github.com/veltman/clmystery)",
-    "crumbs": [
-      "04 Server"
-    ]
-  },
-  {
-    "objectID": "session_notes/2026-11-12_server.html#und-auf-einem-server",
-    "href": "session_notes/2026-11-12_server.html#und-auf-einem-server",
-    "title": "04 Server",
-    "section": "… und auf einem Server",
-    "text": "… und auf einem Server\n\nBeispiel: uberspace\nSehr lieber Webhoster mit Tipps für Einsteiger*innen, vielen Anleitungen, fairen Preisen und einem kostenlosen Testmonat.\n\neine eigene Website ins Netz stellen: https://u8lab.uberspace.de/howto_website/\neinen Befehl / ein Skript regelmäßig ausführen: https://u8manual.uberspace.de/services_cron/",
-    "crumbs": [
-      "04 Server"
-    ]
-  },
-  {
-    "objectID": "session_notes/00_intro.html",
-    "href": "session_notes/00_intro.html",
-    "title": "00 Intro",
-    "section": "",
-    "text": "Wir lernen mit vielen praktischen Übungen und kompaktem theoretischem Input, wie man Geschichten in Daten findet. Dazu lernen wir unsere Rechner und das Internet besser kennen. Insbesondere schauen wir uns an, wie und wo man Daten findet, wie man eigene Datensätze erstellt und wie man Erkenntnisse aus Daten kommuniziert.\nWichtig: Wir versuchen uns auch an Visualisierungen. Weil es dazu aber viele andere Kurse gibt, konzentrieren wir uns darauf, die richtige Visualisierung auszuwählen und zu lernen, wie wir Daten dafür strukturieren.\n\n\n\n\n\n🌍 Das Wissen ist da – ich helfe euch dabei, es zu verstehen und anwenden zu können.\n🪑 Die Idee: Wir nutzen die Zeit im Seminarraum möglichst gut, damit ihr rausgeht und die Grundlagen sicher beherrscht.\n🚀 Wer mehr will: Ich empfehle euch Ressourcen und Material, um noch tiefer einzusteigen."
-  },
-  {
-    "objectID": "session_notes/00_intro.html#was-machen-wir-in-diesem-seminar",
-    "href": "session_notes/00_intro.html#was-machen-wir-in-diesem-seminar",
-    "title": "00 Intro",
-    "section": "",
-    "text": "Wir lernen mit vielen praktischen Übungen und kompaktem theoretischem Input, wie man Geschichten in Daten findet. Dazu lernen wir unsere Rechner und das Internet besser kennen. Insbesondere schauen wir uns an, wie und wo man Daten findet, wie man eigene Datensätze erstellt und wie man Erkenntnisse aus Daten kommuniziert.\nWichtig: Wir versuchen uns auch an Visualisierungen. Weil es dazu aber viele andere Kurse gibt, konzentrieren wir uns darauf, die richtige Visualisierung auszuwählen und zu lernen, wie wir Daten dafür strukturieren.\n\n\n\n\n\n🌍 Das Wissen ist da – ich helfe euch dabei, es zu verstehen und anwenden zu können.\n🪑 Die Idee: Wir nutzen die Zeit im Seminarraum möglichst gut, damit ihr rausgeht und die Grundlagen sicher beherrscht.\n🚀 Wer mehr will: Ich empfehle euch Ressourcen und Material, um noch tiefer einzusteigen."
-  },
-  {
-    "objectID": "session_notes/00_intro.html#semesterplan",
-    "href": "session_notes/00_intro.html#semesterplan",
-    "title": "00 Intro",
-    "section": "Semesterplan",
-    "text": "Semesterplan\n\n\n\nDatum\nTopic\n\n\n\n\n15.10.2026\nEinführung\n\n\n22.10.2026\nWorkflow & Werkzeuge\n\n\n29.10.2026\nIch habe Daten, was jetzt?\n\n\n05.11.2026\nIch habe eine Frage, aber keine Daten – was jetzt?\n\n\n12.11.2026\nWie funktionieren Terminal & Server\n\n\n03.12.2026\nRaum für eigene Ideen\n\n\n10.12.2026\nArbeit mit Kartendaten\n\n\n17.12.2026\nElemente des Storytelling\n\n\n07.01.2026\nBild und Text, Audio und Video als Datenquelle\n\n\n14.01.2026\nEigene Ideen umsetzen\n\n\n21.01.2027\nTexten in und um Grafiken herum\n\n\n28.01.2027\nWie funktionieren Datenbanken\n\n\n21.01.2027\nNIAM\n\n\n28.01.2027\ntba\n\n\n04.02.2027\ntba\n\n\n11.02.2027\ntba"
-  },
-  {
-    "objectID": "session_notes/00_intro.html#eckpunkte-erwartungen",
-    "href": "session_notes/00_intro.html#eckpunkte-erwartungen",
-    "title": "00 Intro",
-    "section": "Eckpunkte – Erwartungen",
-    "text": "Eckpunkte – Erwartungen\nIn der Einführungssitzung haben wir darüber gesprochen, was ihr euch wünscht – daran werde ich das Angebot ausrichten."
-  },
-  {
-    "objectID": "session_notes/05_workflow.html",
-    "href": "session_notes/05_workflow.html",
-    "title": "05 Workflow",
-    "section": "",
-    "text": "Wenn ihr ein Thema im Kopf habt und dazu Daten sucht, könnten diese Links hilfreich sein."
-  },
-  {
-    "objectID": "session_notes/07_storytelling.html",
-    "href": "session_notes/07_storytelling.html",
-    "title": "07 Storytelling",
-    "section": "",
-    "text": "tbd"
-  },
-  {
-    "objectID": "session_notes/04_server.html",
-    "href": "session_notes/04_server.html",
-    "title": "04 Server",
-    "section": "",
-    "text": "HinweisWas wir heute machen\n\n\n\n\nBisschen Spaß mit Musikdaten\nDatenquelle: Internet\nWie funktionieren Server?\nEin Beispiel für eine Musik-Geschichte:"
-  },
-  {
-    "objectID": "session_notes/04_server.html#übung-musik-us-charts",
-    "href": "session_notes/04_server.html#übung-musik-us-charts",
-    "title": "04 Server",
-    "section": "Übung: Musik – US-Charts",
-    "text": "Übung: Musik – US-Charts\nSeit 1958 veröffentlicht das US-Magazin “Billboard” jeden Dienstag die “beliebtesten” Songs – basierend auf Verkäufen, Airplay und Streaming der jeweiligen Erfassungswoche. Alle Top-Titel hat Chris Dalla Riva für seinen Blog und sein Buch zusammengetragen und freundlicherweise als Google-Tabelle veröffentlicht: Billboard Hot 100 Number Ones Database."
-  },
-  {
-    "objectID": "session_notes/04_server.html#datenquellen",
-    "href": "session_notes/04_server.html#datenquellen",
-    "title": "04 Server",
-    "section": "Datenquellen",
-    "text": "Datenquellen\n\n\n\n\n\n\nStatistisches Bundesamt\nStatistische Landesämter\ngovdata.de – Daten von Behörden, Kommunen, etc.\nDrucksachen Bundestag\nGoogle Dataset Search\n\n\nWelche Daten dürfen wir benutzen?\n“Open Data” ist ein feststehender Begriff seit vielen Jahren. In Deutschland gibt es dafür verschiedenste Regelungen, aber keine umfassende Verpflichtung, dass öffentliche Einrichtungen offene Daten verfügbar machen müssen. Dabei bedeutet das, dass man Daten frei nutzen kann, ohne weitere Einschränkungen:\n\n“Open means anyone can freely access, use, modify, and share for any purpose (subject, at most, to requirements that preserve provenance and openness).”\nhttps://opendefinition.org/\n\nIn der Praxis ist das in Deutschland oft anders umgesetzt und die datenveröffentlichende Stelle verlangt ihre Nennung. Das regelt die jeweilige Lizenz:\n\n“Gemeinfreiheit” CCO\nCC BY 4.0\n“Datenlizenz Deutschland” BY, Zero\n\ngovdata.de rät zu CC-Lizenzen"
-  },
-  {
-    "objectID": "session_notes/04_server.html#beispiel-freie-plätze-sind-rar-die-lage-in-bayerischen-frauenhäusern",
-    "href": "session_notes/04_server.html#beispiel-freie-plätze-sind-rar-die-lage-in-bayerischen-frauenhäusern",
-    "title": "04 Server",
-    "section": "Beispiel: “Freie Plätze sind rar: Die Lage in bayerischen Frauenhäusern”",
-    "text": "Beispiel: “Freie Plätze sind rar: Die Lage in bayerischen Frauenhäusern”\n2026: br24.de + CORRECTIV.Lokal → ndr.de, KATAPULT Sachsen, SWR…\n2023: correctiv.org\n\n\n\n\n\n→ Original-Website: frauenhaus-suche.de"
-  },
-  {
-    "objectID": "session_notes/04_server.html#übung-defekte-aufzüge-rolltreppen-in-münchen",
-    "href": "session_notes/04_server.html#übung-defekte-aufzüge-rolltreppen-in-münchen",
-    "title": "04 Server",
-    "section": "Übung: Defekte Aufzüge / Rolltreppen in München",
-    "text": "Übung: Defekte Aufzüge / Rolltreppen in München\n\n\n\n\n\nWebsite der Münchner Verkehrsgesellschaft MVG\nSchritt 1: Was wünscht sich die Website-Betreiberin – was dürfen wir automatisiert auslesen? → robots.txt\nSchritt 2: Wir schauen uns um: Was brauchen wir? → Developer-Tools öffnen (Rechtsklick oder Tastenkombination, je nach Browser + Betriebssystem) → Tipp: Interessant ist oft “Network → XHR”.\n\n\n\n\n\n\nHinweisWas ist XHR?\n\n\n\nWebseiten bestehen technisch aus HTML-Code. Hier haken “echte Programmierer” gern ein und korrigieren: HTML ist aber nur eine Auszeichnungssprache, das hat nichts mit Code zu tun.\nStimmt: HTML heißt HyperTextMarkupLanguage und kann vor allem verschiedene Elemente auf einer Website darstellen: Eine Überschrift auf dem höchsten Level wird markiert mit &lt;h1&gt; am Anfang und &lt;/h1&gt; am Ende, eher eine Unterüberschrift mit &lt;h2&gt; und &lt;/h2&gt;, eine Unterunterüberschrift mit &lt;h3&gt; und &lt;/h3&gt; und so weiter…\nLinks sind oft interessant, die sind gekennzeichnet mit &lt;a href=\"https://example.com\"&gt;Hier klicken&lt;/a&gt;. Hier klicken steht dann in Link-Formatierung auf der Website. Der Teil in Anführungszeichen hinter href= ist die URL, wo man hingeleitet wird.\nWenn jetzt eine Website was “können” soll, sich also anpassen oder Daten laden, dann nutzt man dafür JavaScript. Das ist eine Programmiersprache, die beispielsweise “wenn, dann…”-Befehle ausführen kann: “Wenn drei Sekunden vorbei sind, dann zeigst du ein neues Bild an, lieber Browser.” Oder eben: “Wenn dieser Code geladen wird, dann hole bitte die Daten im Hintergrund von folgender Website.”\nUnd solche Daten werden dann im Hintergrund übertragen, ohne dass die Website neu geladen werden muss, mittels eines “XHR”, oder ausgeschrieben “XMLHttpRequest”. Der Server bekommt also eine Anfrage: Ey, gib mal Daten. Und zwar in verschiedenen Formaten, XML steht im Namen, kann aber auch JSON sein.\n\n\nSchritt 3: Wir schauen uns die reinen Daten im Rohformat “JSON” an: Schnittstelle\nSchritt 4: Wir speichern uns die Daten ab, um sie lokal weiterzuverarbeiten.\n\n\nR-Code ausklappen\n\n\nlibrary(jsonlite)\nlibrary(rrapply)\n\nx &lt;- fromJSON(\"https://www.mvg.de/.rest/mvgZoom/api/stations\", simplifyVector = FALSE)\n\ndf &lt;- x |&gt; \n  rrapply(how=\"melt\")"
-  },
-  {
-    "objectID": "session_notes/04_server.html#übung-drogerie-produkte",
-    "href": "session_notes/04_server.html#übung-drogerie-produkte",
-    "title": "04 Server",
-    "section": "Übung: Drogerie-Produkte",
-    "text": "Übung: Drogerie-Produkte\nWie viel kosten 100ml Sonnencreme im Durchschnitt und was ist der niedrigste Preis für 100ml Sonnencreme?\n\n\n\n\n\n\n\nCode anzeigen\n\nurl &lt;- \"https://product-search.services.dmtech.com/de/search/crawl?query=Gesicht&allCategories.id=020401&pageSize=30&searchType=editorial-search&sort=editorial_relevance&type=search-static&enablePharmacy=true\"\nx &lt;- fromJSON(url, simplifyVector = FALSE)\n\ndf &lt;- x |&gt; \n  rrapply(how=\"melt\")"
-  },
-  {
-    "objectID": "session_notes/04_server.html#unterwegs-im-eigenen-computer",
-    "href": "session_notes/04_server.html#unterwegs-im-eigenen-computer",
-    "title": "04 Server",
-    "section": "Unterwegs im eigenen Computer",
-    "text": "Unterwegs im eigenen Computer\nHier der Anleitung folgen und als zip-Ordner in den Seminarordner runterladen + speichern:\nCommandline Mystery: (https://github.com/veltman/clmystery)"
-  },
-  {
-    "objectID": "session_notes/04_server.html#und-auf-einem-server",
-    "href": "session_notes/04_server.html#und-auf-einem-server",
-    "title": "04 Server",
-    "section": "… und auf einem Server",
-    "text": "… und auf einem Server\n\nBeispiel: uberspace\nSehr lieber Webhoster mit Tipps für Einsteiger*innen, vielen Anleitungen, fairen Preisen und einem kostenlosen Testmonat.\n\neine eigene Website ins Netz stellen: https://u8lab.uberspace.de/howto_website/\neinen Befehl / ein Skript regelmäßig ausführen: https://u8manual.uberspace.de/services_cron/"
-  },
-  {
-    "objectID": "session_notes/02_data.html",
-    "href": "session_notes/02_data.html",
-    "title": "02 Data",
-    "section": "",
-    "text": "Theorie:\n\nWiederholung Grundprinzipien der Datenarbeit (Zeit- und Projektplanung)\nDatenquellen, Lizenzen & Open Data\n\nPraxis:\n\nTabelle aus PDF extrahieren\n\nTechnik:\n\nDateiformate: Tabellen in PDF & html\nTools: Tabula, Developertools\n\nDaten:\n\nHundebiss-Statistik Berlin & Rheinland-Pfalz :::"
-  },
-  {
-    "objectID": "session_notes/02_data.html#worum-es-heute-geht",
-    "href": "session_notes/02_data.html#worum-es-heute-geht",
-    "title": "02 Data",
-    "section": "",
-    "text": "Theorie:\n\nWiederholung Grundprinzipien der Datenarbeit (Zeit- und Projektplanung)\nDatenquellen, Lizenzen & Open Data\n\nPraxis:\n\nTabelle aus PDF extrahieren\n\nTechnik:\n\nDateiformate: Tabellen in PDF & html\nTools: Tabula, Developertools\n\nDaten:\n\nHundebiss-Statistik Berlin & Rheinland-Pfalz :::"
-  },
-  {
-    "objectID": "session_notes/02_data.html#beispiel-warum-sich-immer-mehr-menschen-krankmelden",
-    "href": "session_notes/02_data.html#beispiel-warum-sich-immer-mehr-menschen-krankmelden",
-    "title": "02 Data",
-    "section": "Beispiel: “Warum sich immer mehr Menschen krankmelden”",
-    "text": "Beispiel: “Warum sich immer mehr Menschen krankmelden”\nvon Sophie Menner, Julia Barthel, Kirsten Girschick, Josef Schön\nbr24.de / tagesschau.de\n\n\n\n\n\n\n\n\n\n\n\nWarnungWie lange dauert’s denn nun?\n\n\n\nInoffizielle Faustregel 😉: Doppelt so lange, wie du denkst + 1 Tag."
-  },
-  {
-    "objectID": "session_notes/02_data.html#datenquellen",
-    "href": "session_notes/02_data.html#datenquellen",
-    "title": "02 Data",
-    "section": "Datenquellen",
-    "text": "Datenquellen\n\n\n\n\n\n\nStatistisches Bundesamt\nStatistische Landesämter\ngovdata.de – Daten von Behörden, Kommunen, etc.\nDrucksachen Bundestag\nGoogle Dataset Search"
-  },
-  {
-    "objectID": "session_notes/02_data.html#wo-kann-man-nach-daten-stöbern",
-    "href": "session_notes/02_data.html#wo-kann-man-nach-daten-stöbern",
-    "title": "02 Data",
-    "section": "Wo kann man nach Daten stöbern?",
-    "text": "Wo kann man nach Daten stöbern?\n\n\n\n\n\n\n“Data Is Plural”, leider eingestellter Podcast + Newsletter, Archiv\nGitHub, z.B. Suche nach “awesome dataset”\nTidyTuesday, wöchentliche Challenge, die sich vor allem auf R bezieht\nkaggle as as very popular platform for data science (but I don’t like it, to me it seems often a bit… contextless?)\nreddit\nOur World in Data\ninternational / Ländervergleich: generell UN-Daten\n\nWeltgesundheitsorganisation WHO\nHumanitäre Daten der UN-Organisation OCHA\n\n\n\nWelche Daten dürfen wir benutzen?\n“Open Data” ist ein feststehender Begriff seit vielen Jahren. In Deutschland gibt es dafür verschiedenste Regelungen, aber keine umfassende Verpflichtung, dass öffentliche Einrichtungen offene Daten verfügbar machen müssen. Dabei bedeutet das, dass man Daten frei nutzen kann, ohne weitere Einschränkungen:\n\n“Open means anyone can freely access, use, modify, and share for any purpose (subject, at most, to requirements that preserve provenance and openness).”\nhttps://opendefinition.org/\n\nIn der Praxis ist das in Deutschland oft anders umgesetzt und die datenveröffentlichende Stelle verlangt ihre Nennung. Das regelt die jeweilige Lizenz:\n\n“Gemeinfreiheit” CCO\nCC BY 4.0\n“Datenlizenz Deutschland” BY, Zero\n\ngovdata.de rät zu CC-Lizenzen"
-  },
-  {
-    "objectID": "session_notes/02_data.html#übung-hundebiss-statistik-rheinland-pfalz-2024",
-    "href": "session_notes/02_data.html#übung-hundebiss-statistik-rheinland-pfalz-2024",
-    "title": "02 Data",
-    "section": "🏋 Übung: Hundebiss-Statistik Rheinland-Pfalz 2024",
-    "text": "🏋 Übung: Hundebiss-Statistik Rheinland-Pfalz 2024\n\n\nSuchtipps anzeigen\n\n\nGoogle-Suche: “innenministerium rheinland pfalz hund filetype:pdf 2024”\n🔗\n\n\n\n\nBeispiel-Bericht anzeigen\n\n“Zahl der Verletzten durch Hundebisse in Berlin zurückgegangen” rbb24.de"
-  },
-  {
-    "objectID": "session_notes/02_data.html#tools-um-tabellen-aus-pdfs-zu-extrahieren",
-    "href": "session_notes/02_data.html#tools-um-tabellen-aus-pdfs-zu-extrahieren",
-    "title": "02 Data",
-    "section": "Tools, um Tabellen aus PDFs zu extrahieren",
-    "text": "Tools, um Tabellen aus PDFs zu extrahieren\n\ntabula Download oder gehostet (öffentlich!!)\nmit der Programmiersprache Python: camelot / excalibur\nfür komplexere Dokumente, Python-Kenntnisse nötig: docling"
-  },
-  {
-    "objectID": "session_notes/02_data.html#wie-finde-ich-tools",
-    "href": "session_notes/02_data.html#wie-finde-ich-tools",
-    "title": "02 Data",
-    "section": "Wie finde ich Tools?",
-    "text": "Wie finde ich Tools?\n\nalternativeto.net: Einstellungen: “Open Source” + eigenes Betriebssystem\ngithub.com: Code-Plattform (gehört Microsoft), die kuratierte “awesome”-Listen hat, z.B. https://github.com/topics/awesome-list\nabgucken bei anderen:\n\nDeutsche Welle Datenteam,\nBayerische Digitalagentur Byte Bayern\n30DayMapChallenge, 30DayChartChallenge"
-  },
-  {
-    "objectID": "session_notes/02_data.html#übung-hundebiss-statistik-berlin-über-die-jahre",
-    "href": "session_notes/02_data.html#übung-hundebiss-statistik-berlin-über-die-jahre",
-    "title": "02 Data",
-    "section": "🏋 Übung: Hundebiss-Statistik Berlin über die Jahre",
-    "text": "🏋 Übung: Hundebiss-Statistik Berlin über die Jahre\n\n\n\n\n\nWir erinnern uns: Auf govdata.de gab es Datensätze bis 2016 zurück…\nHerausforderungen: - wir müssen die alle runterladen (= scraping) - idealerweise brauchen wir das in einer Datei (= coding)\n\nSchritt 1: Links zu csv-Dateien sammeln\n\nBrowser öffnen + Developer-Tools ausklappen (Win/Linux: Ctrl + Shift + I or F12; macOS: Cmd + Opt + I)\nGanz links in der Ecke auf das Icon mit Rechteck und Cursor klicken (Win/Linux: Ctrl + Shift + C; macOS: Cmd + Opt + C)\njetzt zu einem csv-Button navigieren und anklicken\n\n\n\nSchritt 3: R installieren\nR-Download\n\n\nSchritt 4: RStudio installieren\nRStudio-Download\n\n\nSchritt 5: R-Projekt anlegen\nEmpfehlung für eine Ordnerstruktur:\n├── code\n├── data\n│   ├── raw\n│   ├── helpers\n│   ├── processed\n│   └── final\n└── report\n    ├── img\n    └── docs\nanlegen:\n\nAnwendung “Terminal” suchen → öffnen\nein paar Befehle ausprobieren:\n\n\nls -l listet alle Ordner und Dateien auf, mit ein paar Metadaten\ncd /hier/ein/pfad/zum/ordner springt zu einem Ordner\npwd zeigt an, in welchem Ordner man sich gerade befindet\nalle Ordner wie oben anlegen: 🪄\n\nmkdir -p code data/raw data/helpers data/processed data/final report/img report/docs\n\n\nSchritt 6: Code kopieren, ausführen, glücklich werden\n\n\nCode anzeigen\n\n\n# load libraries\nlibrary(stringr)\n\n# read html\nhtml &lt;- read_html(\"https://www.govdata.de/suche/daten/hundebiss-statistik-berlin\")\n\n# extract all links\nlinks &lt;- html |&gt; \n  html_elements(\"a\") |&gt; \n  html_attr(\"href\")\n\n# filter links if they end with \".csv\"\ncsv_links &lt;- links[str_detect(links, \".csv$\")]\n\n# download all csv files\nfor (u in csv_links) {\n  download.file(u, file.path(here::here(\"data/raw\"), basename(u)))\n}"
-  },
-  {
-    "objectID": "session_notes/02_data.html#übung-musik-us-charts",
-    "href": "session_notes/02_data.html#übung-musik-us-charts",
-    "title": "02 Data",
-    "section": "Übung: Musik – US-Charts",
-    "text": "Übung: Musik – US-Charts\nSeit 1958 veröffentlicht das US-Magazin “Billboard” jeden Dienstag die “beliebtesten” Songs – basierend auf Verkäufen, Airplay und Streaming der jeweiligen Erfassungswoche. Alle Top-Titel hat Chris Dalla Riva für seinen Blog und sein Buch zusammengetragen und freundlicherweise als Google-Tabelle veröffentlicht: Billboard Hot 100 Number Ones Database.\n→ Welche Geschichten lassen sich darin finden?\n\n\n\n\n\nEin Beispiel für eine Musik-Geschichte:\n\nThe Pudding, “Love Songs, RIP”"
-  },
-  {
-    "objectID": "session_notes/12_conference.html",
-    "href": "session_notes/12_conference.html",
-    "title": "12 Conference",
-    "section": "",
-    "text": "tbd"
-  },
-  {
-    "objectID": "session_notes/01_tools.html",
-    "href": "session_notes/01_tools.html",
-    "title": "01 Tools",
-    "section": "",
-    "text": "HinweisWorum es heute geht\n\n\n\n\nTheorie:\n\nGrundprinzipien der Datenarbeit (Zeit- und Projektplanung)\n\nPraxis:\n\nTabellarische Dateiformate in Tabellenkalkulation laden und aufbereiten\nFragen an einen Datensatz entwickeln\n\nTechnik:\n\nDateiformate: csv\nTools: Tabellenkalkulation, Datawrapper\n\nDaten:\n\nHundebiss-Statistik Berlin"
-  },
-  {
-    "objectID": "session_notes/01_tools.html#storytelling-die-grundlagen",
-    "href": "session_notes/01_tools.html#storytelling-die-grundlagen",
-    "title": "01 Tools",
-    "section": "Storytelling – Die Grundlagen",
-    "text": "Storytelling – Die Grundlagen\n\n1. Was ist eine Geschichte?\nGute Frage, hierzu könnte man ein eigenes Studium machen. Oder man nimmt die Abkürzung und liest ein Buch wie beispielsweise “Storytelling” von Sven Preger, der vor allem Audio-Geschichten erzählt, z.B. für den Deutschlandfunk oder den WDR. Darin steht:\n“Eine Geschichte besteht in aller Regel aus drei Basis-Elementen: eine aktiv-handelnde Person, ein konkretes Ziel und (etliche) Widerstände.\nEs gibt viele Möglichkeiten, diese Basis-Elemente zu strukturieren. In der Erzähltheorie gibt es verschiedene Modelle, wie Handlungen strukturiert sein können. Ganz klassisch, wie in den Dramen von Goethe und Schiller lernt man in der Schule oft den Aufbau, der sich bis auf Sophokles im antiken Griechenland zurückführen lässt: auslösendes Moment im ersten Akt, Zuspitzung des Konflikts im zweiten Akt, Herausforderung im dritten, Höhepunkt im vierten und dann die Auflösung im fünften Akt. Hier eine Abbildung aus einem mehr oder weniger zufällig ausgewählten Lehrbuch (Harzer 2017, 197):\n\n\n\n\n\nInsbesondere in der Filmindustrie ist mittlerweile aber auch das Konzept der “Heldenreise” verbreitet, hier dargestellt von Sven Preger in seinem Buch “Storytelling” (S. 74):\n\nDas ist natürlich ganz schön detailliert und komplex. Um die eigene Geschichte zu strukturieren, schlägt Sven Preger deshalb, kurz und prägnant, einen Erzählsatz vor:\n\n“A (der Protagonist) will B (seine Absicht/sein Ziel), weil er C (die Motivation), stößt aber auf D (Hindernisse). Diese Hindernisse muss der Protagonist überwinden, oder es zumindest versuchen. Der Erzählsatz ist damit der Kompass, an dem sich die Geschichte ausrichtet.”\n\n\n\n2. Was ist eine Nachricht?\nJetzt soll eine Geschichte ja in unserem Fall nicht fiktional sein, sondern vor allem Wissen vermitteln. Aber was ist überhaupt relevant, und damit vermittelnswert?\nIm Journalismus gibt es unterschiedliche Darstellungsformen. Grob unterteilt man in informierende und meinungsäußernde Formen. Informierend sind Nachrichten, Reportagen, Interviews oder Korrespondentenberichte. Meinungsäußernd ist zum Beispiel der Kommentar.\nEine Nachricht sollte möglichst viele der sieben wichten Fragen beantworten – diese können wir verwenden, um Fragen an unsere Daten zu entwickeln:\n\nWer? (Wer hat am meisten…? Wer hat am wenigsten…?)\nWas? (Was ist anders als vielleicht angenommen?)\nWo? (Wo häufen sich die Ereignisse?)\nWann? (Wann hat sich etwas verändert? Wie hat sich etwas entwickelt?)\nWie? (Wie hängen x und y zusammen?)\n(Warum?)\nWoher? (Woher kommen die Daten? Wer hat sie mit welchem Interesse erhoben?)\n\n(siehe Einführung in den praktischen Journalismus)\n\n\n\n\n\n\nHinweisPraktische Probe, ob eine Nachricht relevant ist\n\n\n\nDer “Küchenzuruf”: Eine Zusammenfassung der zentralen Aussage in maximal zwei Sätzen. Der Begriff wurde vom Stern-Redakteur Henri Nannen geprägt und durch eine beispielhafte Situation erklärt, in der ein gewisser Hans im Esszimmer den ‚Stern‘ liest, während „Frau Grete“ in der Küche „sich die Schürze umbindet, um sich für den Abwasch vorzubereiten“. Nach „beendigter Lektüre“ ruft Hans seiner Grete in die Küche zu: „Mensch Grete, die in Bonn spinnen komplett! Die wollen schon wieder die Steuern erhöhen!“\nDas würde man heute hoffentlich anders erklären, aber das Prinzip bleibt das gleiche:\n“Hey, hast du schon gehört? …!”"
-  },
-  {
-    "objectID": "session_notes/01_tools.html#grundprinzipien-der-datenarbeit",
-    "href": "session_notes/01_tools.html#grundprinzipien-der-datenarbeit",
-    "title": "01 Tools",
-    "section": "Grundprinzipien der Datenarbeit",
-    "text": "Grundprinzipien der Datenarbeit\n\n\n\n\n\n\nWir verändern niemals Originaldaten.\nWir arbeiten möglichst nachvollziehbar, also möglichst nah am Original.\nWir dokumentieren unsere Arbeitsschritte, um sie reproduzieren zu können.\n\n\n→ Wir rechnen also mit Fehlern und arbeiten so, dass wir sie finden und korrigieren können.\n\n\nDas Ding mit der Objektivität…\nDie Vorstellung, Journalismus müsse “neutral” sein, ist weit verbreitet. Tatsächlich steht im Medienstaatsvertrag aber kein Wort von Neutralität in Bezug auf den Journalismus. Stattdessen sind die öffentlich-rechtlichen Medienanstalten verpflichtet zur “unabhängigen, sachlichen, wahrheitsgemäßen und umfassenden Information und Berichterstattung”. (Kann man nachlesen oder in sechs Minuten hier nachhören.)\nEin verbreitetes Zitat stammt von dem Fernseh-Journalisten Hanns Joachim Friedrichs: “Einen guten Journalisten erkennt man daran, dass er sich nicht gemein macht mit einer Sache, auch nicht mit einer guten Sache.” Das kann ohne Kontext aber leicht missverstanden werden und wird immer wieder diskutiert. Die beste Einordnung liefert ein Text von Uebermedien. Der Kern: Journalist*innen müssen berichten über alles, was in der Welt passiert. Und dürfen sich davon nicht überrollen lassen. Sonst könnten sie ihren Job nicht machen.\nWie sich Journalist*innen, insbesondere im öffentlich-rechtlichen Rundfunk, äußern dürfen, wird immer wieder angegriffen. Aktuell beispielsweise in Bayern mit Reformplänen für ein neues Rundfunkgesetz. Das will unter anderem im Prinzip eine “Informationsquote” fürs Fernsehen vorschreiben. Aber auch die Zivilgesellschaft soll sich möglichst nicht “politisch” äußern – das Demokratieförderprogramm soll gerade unter Leitung von Ministerin Karin Prien “in die Mitte” gerückt werden. Hier gut erklärt in einem Artikel der Zeit. Was bleibt: Alleine die permanente Unterstellung, dass Institutionen, die sich für ein vielfältiges und friedliches Miteinander einsetzen, “links” sind, verunsichert.\nUmso wichtiger ist gute Arbeit – und erklären, was gute Arbeit ist. Im Kontext von Daten heißt das:\n\n\n\n\n\n\nHinweisLeitlinien\n\n\n\nEs gibt viele allgemein akzeptierte Regeln für zuverlässige Recherche. Hier sind ein paar:\n\nBemühe dich, alle relevanten Quellen zu finden.\nLasse keine Quelle unter den Tisch fallen, nur weil sie etwas anderes behauptet, als du dir erhofft hast.\nMache deinen Quellen transparent.\nZitiere korrekt und ohne Aussagen aus dem Kontext zu reißen.\nFormuliere deine Erkenntnisse so deutlich und konkret wie möglich.\nWeise ehrlich darauf hin, was du nicht herausfinden konntest.\nLasse einen unabhängigen Experten über deine Arbeit schauen, bevor du sie publizierst.\n\n(vgl. Sengers und Hunter 2018, 20f)"
-  },
-  {
-    "objectID": "session_notes/01_tools.html#wie-plane-ich-ein-datenprojekt",
-    "href": "session_notes/01_tools.html#wie-plane-ich-ein-datenprojekt",
-    "title": "01 Tools",
-    "section": "Wie plane ich ein Datenprojekt?",
-    "text": "Wie plane ich ein Datenprojekt?\n\n\n\n\n\n\nBeispielablauf\n\nIdee: Irgendjemand hat eine Idee…\nDatenrecherche: Welche Daten gibt es?\nQuellenkritik: Was können die Daten sagen, was nicht?\nHypothesen finden: “Drehbuch der Recherche”\nDaten analysieren: Hypothesen prüfen\nDaten einordnen lassen: Expert*innen suchen, Interviews und Hintergrundgespräche führen\nVeröffentlichung planen: Grafiken entwerfen, texten\nErgebnisse verifizieren: mindestens 4-Augen-Check"
-  },
-  {
-    "objectID": "session_notes/01_tools.html#übung-hundebiss-statistik-berlin-2024",
-    "href": "session_notes/01_tools.html#übung-hundebiss-statistik-berlin-2024",
-    "title": "01 Tools",
-    "section": "🏋 Übung: Hundebiss-Statistik Berlin 2024",
-    "text": "🏋 Übung: Hundebiss-Statistik Berlin 2024\n\n\n\n\n\n“Gestern hat ein Hund einen Menschen schwer verletzt. Passiert sowas eigentlich öfter?”\n\n1. 🔍 Datenrecherche: Welche Daten gibt es?\n\n\nSuchtipps anzeigen\n\n\nSuchmaschine → Website Berlin\ngovdata.de → Datensatz zum Download\n\n\n\nWir mögen CSV-Dateien\n\ngrößter Vorteil: klein\nsehr schlicht, können eigentlich alle Programme öffnen\nNachteil: speichern keinen Kontext\n\n\n\n\n2. 📐 Quellenkritik: Was können die Daten sagen, was nicht?\n\nWas sind die aktuellsten verfügbaren Daten – in welchen Zyklen werden frische Daten veröffentlicht?\nKönnte es ein, dass bis zur geplanten Veröffentlichung aktualisierte Daten bereitstehen?\nWie zuverlässig sind die Daten – kommen sie möglichst direkt von der Erhebungsstelle?\nWas wissen wir über die Daten – gibt es Kontext-Informationen?\n\n\n\n3. 🤔 Hypothesen finden: “Drehbuch der Recherche”\n\nWelche Hunde haben die meisten Menschen verletzt?\nWelche Hunde haben im Verhältnis zu allen Menschen, die sie verletzt haben, die meisten Menschen schwer verletzt?\nWelche Hunde, die nicht als gefährlich gelten, haben mehr Menschen verletzt, als solche, die als gefährlich gelten?\n\n\n\n4. 🛠 Daten analysieren: Hypothesen prüfen\n\nHier: Summen bilden, Anteile ausrechnen\n\n\n\n5. 💬 Daten einordnen lassen: Interviews & Hintergrund\n\nGibt es einen Kontakt zur datenveröffentlichenden Stelle – wer ist fachlich zuständig?\nWelche Expert*innen beschäftigen sich noch mit den Daten und können in einem Hintergrundgespräch die Methodik einordnen?\n\n\n\n6. ✍️ Veröffentlichung planen: Grafiken entwerfen, texten\n\nWas ist interessant?\nDie richtige Grafik zur Aussage finden: \n\n🔗 The Visual Vocabulary, developed and published by Financial Times (FT)\n🔗 Datawrapper: “A friendly guide to choosing a chart type”\n🔗 Storytelling with Data: “SWD Chart Guide”\n\nEmpfehlung für Visualisierungen: Datawrapper\n\n\n\n7. 👀 Ergebnisse verifizieren: mindestens 4-Augen-Check\n\nAussagen auf Plausibilität prüfen\ndokumentierte Schritte nachvollziehen"
-  },
-  {
-    "objectID": "session_notes/01_tools.html#langeweile",
-    "href": "session_notes/01_tools.html#langeweile",
-    "title": "01 Tools",
-    "section": "Langeweile?",
-    "text": "Langeweile?\n\nWeiterlesen / -hören\n\nStorytelling:\n\nSven Preger (2024): “Geschichten erzählen : Storytelling für Radio und Podcast”\nBR kontrovers (2025): “Bauen im Überschwemmungsgebiet, Unterwegs mit der Dorfpolizei und mehr”\n\nDatenjournalismus:\n\nChristina Elmer, Lorenz Matzat (Hrsg.): “Handbuch Daten und KI im Journalismus”\n\nJournalismus allgemein:\n\nGabriele Hooffacker, Klaus Meier (2026): “La Roches Einführung in den praktischen Journalismus”\nMaria Ressa (2022): “How to stand up to a dictator”\nPodcast: Anja Reschke im Hotel Matze (2025): “Welche Aufgabe hat der Journalismus”\n\n\n\n\nAusprobieren\n\nimmer nett: Was waren die häufigsten Vornamen, z.B. in Rostock oder Berlin"
-  },
-  {
-    "objectID": "session_notes/10_text.html",
-    "href": "session_notes/10_text.html",
-    "title": "10 Text",
-    "section": "",
-    "text": "tbd"
-  },
-  {
-    "objectID": "session_notes/03_research.html",
-    "href": "session_notes/03_research.html",
-    "title": "03 Research",
-    "section": "",
-    "text": "HinweisWas wir heute machen\n\n\n\n\nganz viele praktische Übungen: arbeiten mit Tabellen\nTabellenkalkulationsprogramme und Code\nRecherchewege und was zu beachten ist\nnochmal Daten im Browser anschauen"
-  },
-  {
-    "objectID": "session_notes/03_research.html#übung-wein",
-    "href": "session_notes/03_research.html#übung-wein",
-    "title": "03 Research",
-    "section": "Übung: Wein",
-    "text": "Übung: Wein\nDer brasilianische Informatik-Professor Rogério Xavier de Azambuja hat 2022 einen großen Datensatz erstellt mit Weinen und “Metadaten”, z.B. wie gern die Weine getrunken werden, woher sie kommen oder zu welchen Gerichten sie passen. Dieser Datensatz ist auf GitHub (kleinere Test-Version mit 100 Einträgen) oder in einem Google-Drive verfügbar. Zum Einstieg eignet sich diese csv-Datei.\n→ Was verraten uns die Daten über die Welt der Weine – und welcher wurde am besten bewertet?"
-  },
-  {
-    "objectID": "session_notes/08_multimedia.html",
-    "href": "session_notes/08_multimedia.html",
-    "title": "08 Multimedia",
-    "section": "",
-    "text": "tbd"
-  },
-  {
     "objectID": "session_notes/06_geodata.html",
     "href": "session_notes/06_geodata.html",
     "title": "06 Geodata",
     "section": "",
-    "text": "In welcher deutschen Stadt gibt es die meisten Galerien?\n\n\nDazu eignet sich beispielsweise die Datenbank von OpenStreetMap. Im Gegensatz zu beispielsweise Google Maps ist OpenStreetMap (kurz OSM) ein Projekt, das die Elemente nicht nur in Form von Karten anzeigt, sondern man kann auch die Daten aller Elemente abrufen.\nIm Browser geht das mit Rechtsklick und “Query features”. Technisch ist die Website overpass-turbo.eu eine gute Möglichkeit, um die Datenbank hinter OSM abzufragen. Dazu am besten den Button “Wizard” oben nutzen.\nEin Verzeichnis der Features ist zu finden im OSM-Wiki.\nZwei wichtige Hinweise:\n\nOpenStreetMap ist ein Gemeinschaftsprojekt, geht ordentlich damit um und nennt die Quelle korrekt. Nicht nur für’s Karma – auch rechtlich relevant! Mehr dazu hier.\nOpenStreetMap ist ein Gemeinschaftsprojekt. Das heißt, es ist nur so gut, wie viele ehrenamtliche Hirne und Hände, die die Welt in Daten umwandeln und speichern. Die Qualität schwankt, ist aber im Großen und Ganzen oft ziemlich gut.\nBesonders Grenzfälle sind herausfordernd. Welche Möglichkeiten gibt es, eine Galerie zu verzeichnen?\n\n\n\n\nGrundsätzlich immer eine gute Idee: Reinzoomen, rauszooomen, reinzoomen, rauszoomen…\nKonkret:\n\nEinen Überblick verschaffen: Wie viele Daten bekomme ich? (Welcher Umfang, welche Tiefe?)\nDie Details verstehen: Welche Fragen zu einem (zufällig gewählten) Beispiel interessieren mich und wie kann ich sie beantworten?\nEinzelfall auf Gesamtdaten verallgemeinern: Wie kann ich die Frage von meinem Einzelfall auf alles ausweiten? Was muss ich dafür abstrahieren und zusammenfassen?\nStimmt meine Verallgemeinerung? Zufällig Einzelfälle rauspicken und prüfen, ob mein Modell funktioniert und mein Verständnis der Daten korrekt ist. Passen die Einzelfälle zum großen Ganzen? Muss ich was anpassen? Was habe ich übersehen?\nWelche Einzelfälle sind erzählbar? Welche Einzelfälle sind geeignet, um das große Ganze zu verstehen? Den eigenen Verständnisprozess muss auch ein Publikum nachmachen – wie kann ich ihnen den Weg am besten zeigen?\n\n\n\n\nWenn man zu verschiedenen Themen “wie viele…” sucht, wird man oft die gleiche Verteilung sehen: Die meisten Häuser gibt es in großen Städten. Die meisten Menschen auch. Und die meisten Straßen. Und die meisten Schulen. Und die meisten Kirchen. Und die meisten Dönerbuden.\nDeshalb lohnt es sich immer, Zahlen ins Verhältnis zu setzen – beispielsweise die Anzahl der Dönerbuden zur Fläche. Oder zu Menschen. Dafür eignet sich in Deutschland das Open-Data-Angebot des Bundesamts für Kartographie und Geodäsie.\nKonkret der Datensatz “VG250-EW 31.12.”, also “Verwaltungsgebiete 1:250 000 mit Einwohnerzahlen, Stand 31.12.”. Den kann man hier herunterladen: https://gdz.bkg.bund.de/index.php/default/open-data/verwaltungsgebiete-1-250-000-mit-einwohnerzahlen-stand-31-12-vg250-ew-31-12.html\n(Ich würde das empfehlen, auszuwählen: “Stand: 31.12., Georeferenzierung: UTM32s, Format: geopackage Inhalt: Ebenen (ZIP, 71 MB)”)\nDafür gibt es verschiedene Optionen: Aufgeteilt nach Datenformaten und aufgeteilt nach Georeferenzierung. Schauen wir uns das näher an:\n\n\n\nDie Erde ist rund. Das ist unpraktisch, wenn wir eine zweidimensionale Karte malen wollen. Also müssen wir die Erde irgendwie flach kriegen. Dafür gibt es verschiedene Begriffe: Kartennetzentwurf, Kartenprojektion oder Kartenabbildung. Eine gute Übersicht gibt es beispielsweise hier.\nAm Ende geht es darum, wie Flächen auf einer Karte gezeigt werden.\nFür Deutschland ist üblich eine dieser Bezeichnungen: EPSG:32732 / WGS 84 / UTM zone 32S\nDa liegt dann nämlich Deutschland ziemlich gut auf der Karte.\nEinige relevante Links:\n\nAlle Georeferenzierungen, die für Deutschland wichtig sind beim BKG\nWikipedia auf deutsch und auf englisch\nEine nette Erklärung der EU\n\n\n\n\nTechnisch betrachtet gibt es viele unterschiedliche Geodatenformate. Weit verbreitet und gut zu handhaben sind vor allem drei: GeoJSON, Shape (shp) und GeoPackage (gpk).\n\n\nKennen wir schon als JSON.\n\n\n\nIst gleich ein ganzer Ordner von Dateien. Jede einzelne ehält eine technische Detailinformation. Wichtig zum Öffnen ist v.a. die Datei mit der Endung .shp.\n\n\n\nEine einzige Datei, die sehr viele Informationen und Daten auf verschiedenen Ebenen enthält.\n\n\n\n\nIm Geodatenbereich gibt es drei Formen von Daten: Punkte, Linien und Flächen. Am Ende ist alles entweder ein Punkt oder eine Linie oder eine Fläche.\nAll das hat in der Regel eine numerische ID. So kann man die Elemente miteinander verbinden. Wenn man beispielsweise eine Karte zeigen möchte, mit Flächen eingefärbt nach einem bestimmten Wert, dann wird der Wert über eine ID zugeordnet.\nIn Deutschland gängig ist der Amtliche Gemeindeschlüssel, kurz AGS.\nWenn es um Flächen geht, ist oft relevant, wie diese sich zueinander verhalten: Dafür gibt es eine Menge “Operationen”.\nVor allem Schnittmengen sind hier wichtig.\n\n\n\n\n\n\nVisuell\nProgrammatisch mit Python\nProgrammatisch mit R\n\n\n\n\nQGIS\nGeoPandas\nsf\n\n\n\n\n\n\n\n“Geocomputation with R”\n“Geocomputation with Python”\n“QGIS”\nPython / GeoPandas library\nR / sf library\nSehr spezifische Videos, aber manchmal gibt es ja auch sehr spezifische Fragestellungen: “Geo” Tag auf media.ccc.de; FOSSGIS steht für “Free and Open Source Geoinformation Systems” und ist eine sehr anerkannte Konferenz für den Umgang mit Freier Software im Geodaten-Bereich"
+    "text": "In welcher deutschen Stadt gibt es die meisten Galerien?\n\n\nDazu eignet sich beispielsweise die Datenbank von OpenStreetMap. Im Gegensatz zu beispielsweise Google Maps ist OpenStreetMap (kurz OSM) ein Projekt, das die Elemente nicht nur in Form von Karten anzeigt, sondern man kann auch die Daten aller Elemente abrufen.\nIm Browser geht das mit Rechtsklick und “Query features”. Technisch ist die Website overpass-turbo.eu eine gute Möglichkeit, um die Datenbank hinter OSM abzufragen. Dazu am besten den Button “Wizard” oben nutzen.\nEin Verzeichnis der Features ist zu finden im OSM-Wiki.\nZwei wichtige Hinweise:\n\nOpenStreetMap ist ein Gemeinschaftsprojekt, geht ordentlich damit um und nennt die Quelle korrekt. Nicht nur für’s Karma – auch rechtlich relevant! Mehr dazu hier.\nOpenStreetMap ist ein Gemeinschaftsprojekt. Das heißt, es ist nur so gut, wie viele ehrenamtliche Hirne und Hände, die die Welt in Daten umwandeln und speichern. Die Qualität schwankt, ist aber im Großen und Ganzen oft ziemlich gut.\nBesonders Grenzfälle sind herausfordernd. Welche Möglichkeiten gibt es, eine Galerie zu verzeichnen?\n\n\n\n\nGrundsätzlich immer eine gute Idee: Reinzoomen, rauszooomen, reinzoomen, rauszoomen…\nKonkret:\n\nEinen Überblick verschaffen: Wie viele Daten bekomme ich? (Welcher Umfang, welche Tiefe?)\nDie Details verstehen: Welche Fragen zu einem (zufällig gewählten) Beispiel interessieren mich und wie kann ich sie beantworten?\nEinzelfall auf Gesamtdaten verallgemeinern: Wie kann ich die Frage von meinem Einzelfall auf alles ausweiten? Was muss ich dafür abstrahieren und zusammenfassen?\nStimmt meine Verallgemeinerung? Zufällig Einzelfälle rauspicken und prüfen, ob mein Modell funktioniert und mein Verständnis der Daten korrekt ist. Passen die Einzelfälle zum großen Ganzen? Muss ich was anpassen? Was habe ich übersehen?\nWelche Einzelfälle sind erzählbar? Welche Einzelfälle sind geeignet, um das große Ganze zu verstehen? Den eigenen Verständnisprozess muss auch ein Publikum nachmachen – wie kann ich ihnen den Weg am besten zeigen?\n\n\n\n\nWenn man zu verschiedenen Themen “wie viele…” sucht, wird man oft die gleiche Verteilung sehen: Die meisten Häuser gibt es in großen Städten. Die meisten Menschen auch. Und die meisten Straßen. Und die meisten Schulen. Und die meisten Kirchen. Und die meisten Dönerbuden.\nDeshalb lohnt es sich immer, Zahlen ins Verhältnis zu setzen – beispielsweise die Anzahl der Dönerbuden zur Fläche. Oder zu Menschen. Dafür eignet sich in Deutschland das Open-Data-Angebot des Bundesamts für Kartographie und Geodäsie.\nKonkret der Datensatz “VG250-EW 31.12.”, also “Verwaltungsgebiete 1:250 000 mit Einwohnerzahlen, Stand 31.12.”. Den kann man hier herunterladen: https://gdz.bkg.bund.de/index.php/default/open-data/verwaltungsgebiete-1-250-000-mit-einwohnerzahlen-stand-31-12-vg250-ew-31-12.html\n(Ich würde das empfehlen, auszuwählen: “Stand: 31.12., Georeferenzierung: UTM32s, Format: geopackage Inhalt: Ebenen (ZIP, 71 MB)”)\nDafür gibt es verschiedene Optionen: Aufgeteilt nach Datenformaten und aufgeteilt nach Georeferenzierung. Schauen wir uns das näher an:\n\n\n\nDie Erde ist rund. Das ist unpraktisch, wenn wir eine zweidimensionale Karte malen wollen. Also müssen wir die Erde irgendwie flach kriegen. Dafür gibt es verschiedene Begriffe: Kartennetzentwurf, Kartenprojektion oder Kartenabbildung. Eine gute Übersicht gibt es beispielsweise hier.\nAm Ende geht es darum, wie Flächen auf einer Karte gezeigt werden.\nFür Deutschland ist üblich eine dieser Bezeichnungen: EPSG:32732 / WGS 84 / UTM zone 32S\nDa liegt dann nämlich Deutschland ziemlich gut auf der Karte.\nEinige relevante Links:\n\nAlle Georeferenzierungen, die für Deutschland wichtig sind beim BKG\nWikipedia auf deutsch und auf englisch\nEine nette Erklärung der EU\n\n\n\n\nTechnisch betrachtet gibt es viele unterschiedliche Geodatenformate. Weit verbreitet und gut zu handhaben sind vor allem drei: GeoJSON, Shape (shp) und GeoPackage (gpk).\n\n\nKennen wir schon als JSON.\n\n\n\nIst gleich ein ganzer Ordner von Dateien. Jede einzelne ehält eine technische Detailinformation. Wichtig zum Öffnen ist v.a. die Datei mit der Endung .shp.\n\n\n\nEine einzige Datei, die sehr viele Informationen und Daten auf verschiedenen Ebenen enthält.\n\n\n\n\nIm Geodatenbereich gibt es drei Formen von Daten: Punkte, Linien und Flächen. Am Ende ist alles entweder ein Punkt oder eine Linie oder eine Fläche.\nAll das hat in der Regel eine numerische ID. So kann man die Elemente miteinander verbinden. Wenn man beispielsweise eine Karte zeigen möchte, mit Flächen eingefärbt nach einem bestimmten Wert, dann wird der Wert über eine ID zugeordnet.\nIn Deutschland gängig ist der Amtliche Gemeindeschlüssel, kurz AGS.\nWenn es um Flächen geht, ist oft relevant, wie diese sich zueinander verhalten: Dafür gibt es eine Menge “Operationen”.\nVor allem Schnittmengen sind hier wichtig.\n\n\n\n\n\n\nVisuell\nProgrammatisch mit Python\nProgrammatisch mit R\n\n\n\n\nQGIS\nGeoPandas\nsf\n\n\n\n\n\n\n\n“Geocomputation with R”\n“Geocomputation with Python”\n“QGIS”\nPython / GeoPandas library\nR / sf library\nSehr spezifische Videos, aber manchmal gibt es ja auch sehr spezifische Fragestellungen: “Geo” Tag auf media.ccc.de; FOSSGIS steht für “Free and Open Source Geoinformation Systems” und ist eine sehr anerkannte Konferenz für den Umgang mit Freier Software im Geodaten-Bereich",
+    "crumbs": [
+      "06 Geodata"
+    ]
   },
   {
     "objectID": "session_notes/06_geodata.html#beispiel-1-dönerbuden",
     "href": "session_notes/06_geodata.html#beispiel-1-dönerbuden",
     "title": "06 Geodata",
     "section": "",
-    "text": "In welcher deutschen Stadt gibt es die meisten Galerien?\n\n\nDazu eignet sich beispielsweise die Datenbank von OpenStreetMap. Im Gegensatz zu beispielsweise Google Maps ist OpenStreetMap (kurz OSM) ein Projekt, das die Elemente nicht nur in Form von Karten anzeigt, sondern man kann auch die Daten aller Elemente abrufen.\nIm Browser geht das mit Rechtsklick und “Query features”. Technisch ist die Website overpass-turbo.eu eine gute Möglichkeit, um die Datenbank hinter OSM abzufragen. Dazu am besten den Button “Wizard” oben nutzen.\nEin Verzeichnis der Features ist zu finden im OSM-Wiki.\nZwei wichtige Hinweise:\n\nOpenStreetMap ist ein Gemeinschaftsprojekt, geht ordentlich damit um und nennt die Quelle korrekt. Nicht nur für’s Karma – auch rechtlich relevant! Mehr dazu hier.\nOpenStreetMap ist ein Gemeinschaftsprojekt. Das heißt, es ist nur so gut, wie viele ehrenamtliche Hirne und Hände, die die Welt in Daten umwandeln und speichern. Die Qualität schwankt, ist aber im Großen und Ganzen oft ziemlich gut.\nBesonders Grenzfälle sind herausfordernd. Welche Möglichkeiten gibt es, eine Galerie zu verzeichnen?\n\n\n\n\nGrundsätzlich immer eine gute Idee: Reinzoomen, rauszooomen, reinzoomen, rauszoomen…\nKonkret:\n\nEinen Überblick verschaffen: Wie viele Daten bekomme ich? (Welcher Umfang, welche Tiefe?)\nDie Details verstehen: Welche Fragen zu einem (zufällig gewählten) Beispiel interessieren mich und wie kann ich sie beantworten?\nEinzelfall auf Gesamtdaten verallgemeinern: Wie kann ich die Frage von meinem Einzelfall auf alles ausweiten? Was muss ich dafür abstrahieren und zusammenfassen?\nStimmt meine Verallgemeinerung? Zufällig Einzelfälle rauspicken und prüfen, ob mein Modell funktioniert und mein Verständnis der Daten korrekt ist. Passen die Einzelfälle zum großen Ganzen? Muss ich was anpassen? Was habe ich übersehen?\nWelche Einzelfälle sind erzählbar? Welche Einzelfälle sind geeignet, um das große Ganze zu verstehen? Den eigenen Verständnisprozess muss auch ein Publikum nachmachen – wie kann ich ihnen den Weg am besten zeigen?\n\n\n\n\nWenn man zu verschiedenen Themen “wie viele…” sucht, wird man oft die gleiche Verteilung sehen: Die meisten Häuser gibt es in großen Städten. Die meisten Menschen auch. Und die meisten Straßen. Und die meisten Schulen. Und die meisten Kirchen. Und die meisten Dönerbuden.\nDeshalb lohnt es sich immer, Zahlen ins Verhältnis zu setzen – beispielsweise die Anzahl der Dönerbuden zur Fläche. Oder zu Menschen. Dafür eignet sich in Deutschland das Open-Data-Angebot des Bundesamts für Kartographie und Geodäsie.\nKonkret der Datensatz “VG250-EW 31.12.”, also “Verwaltungsgebiete 1:250 000 mit Einwohnerzahlen, Stand 31.12.”. Den kann man hier herunterladen: https://gdz.bkg.bund.de/index.php/default/open-data/verwaltungsgebiete-1-250-000-mit-einwohnerzahlen-stand-31-12-vg250-ew-31-12.html\n(Ich würde das empfehlen, auszuwählen: “Stand: 31.12., Georeferenzierung: UTM32s, Format: geopackage Inhalt: Ebenen (ZIP, 71 MB)”)\nDafür gibt es verschiedene Optionen: Aufgeteilt nach Datenformaten und aufgeteilt nach Georeferenzierung. Schauen wir uns das näher an:\n\n\n\nDie Erde ist rund. Das ist unpraktisch, wenn wir eine zweidimensionale Karte malen wollen. Also müssen wir die Erde irgendwie flach kriegen. Dafür gibt es verschiedene Begriffe: Kartennetzentwurf, Kartenprojektion oder Kartenabbildung. Eine gute Übersicht gibt es beispielsweise hier.\nAm Ende geht es darum, wie Flächen auf einer Karte gezeigt werden.\nFür Deutschland ist üblich eine dieser Bezeichnungen: EPSG:32732 / WGS 84 / UTM zone 32S\nDa liegt dann nämlich Deutschland ziemlich gut auf der Karte.\nEinige relevante Links:\n\nAlle Georeferenzierungen, die für Deutschland wichtig sind beim BKG\nWikipedia auf deutsch und auf englisch\nEine nette Erklärung der EU\n\n\n\n\nTechnisch betrachtet gibt es viele unterschiedliche Geodatenformate. Weit verbreitet und gut zu handhaben sind vor allem drei: GeoJSON, Shape (shp) und GeoPackage (gpk).\n\n\nKennen wir schon als JSON.\n\n\n\nIst gleich ein ganzer Ordner von Dateien. Jede einzelne ehält eine technische Detailinformation. Wichtig zum Öffnen ist v.a. die Datei mit der Endung .shp.\n\n\n\nEine einzige Datei, die sehr viele Informationen und Daten auf verschiedenen Ebenen enthält.\n\n\n\n\nIm Geodatenbereich gibt es drei Formen von Daten: Punkte, Linien und Flächen. Am Ende ist alles entweder ein Punkt oder eine Linie oder eine Fläche.\nAll das hat in der Regel eine numerische ID. So kann man die Elemente miteinander verbinden. Wenn man beispielsweise eine Karte zeigen möchte, mit Flächen eingefärbt nach einem bestimmten Wert, dann wird der Wert über eine ID zugeordnet.\nIn Deutschland gängig ist der Amtliche Gemeindeschlüssel, kurz AGS.\nWenn es um Flächen geht, ist oft relevant, wie diese sich zueinander verhalten: Dafür gibt es eine Menge “Operationen”.\nVor allem Schnittmengen sind hier wichtig.\n\n\n\n\n\n\nVisuell\nProgrammatisch mit Python\nProgrammatisch mit R\n\n\n\n\nQGIS\nGeoPandas\nsf\n\n\n\n\n\n\n\n“Geocomputation with R”\n“Geocomputation with Python”\n“QGIS”\nPython / GeoPandas library\nR / sf library\nSehr spezifische Videos, aber manchmal gibt es ja auch sehr spezifische Fragestellungen: “Geo” Tag auf media.ccc.de; FOSSGIS steht für “Free and Open Source Geoinformation Systems” und ist eine sehr anerkannte Konferenz für den Umgang mit Freier Software im Geodaten-Bereich"
+    "text": "In welcher deutschen Stadt gibt es die meisten Galerien?\n\n\nDazu eignet sich beispielsweise die Datenbank von OpenStreetMap. Im Gegensatz zu beispielsweise Google Maps ist OpenStreetMap (kurz OSM) ein Projekt, das die Elemente nicht nur in Form von Karten anzeigt, sondern man kann auch die Daten aller Elemente abrufen.\nIm Browser geht das mit Rechtsklick und “Query features”. Technisch ist die Website overpass-turbo.eu eine gute Möglichkeit, um die Datenbank hinter OSM abzufragen. Dazu am besten den Button “Wizard” oben nutzen.\nEin Verzeichnis der Features ist zu finden im OSM-Wiki.\nZwei wichtige Hinweise:\n\nOpenStreetMap ist ein Gemeinschaftsprojekt, geht ordentlich damit um und nennt die Quelle korrekt. Nicht nur für’s Karma – auch rechtlich relevant! Mehr dazu hier.\nOpenStreetMap ist ein Gemeinschaftsprojekt. Das heißt, es ist nur so gut, wie viele ehrenamtliche Hirne und Hände, die die Welt in Daten umwandeln und speichern. Die Qualität schwankt, ist aber im Großen und Ganzen oft ziemlich gut.\nBesonders Grenzfälle sind herausfordernd. Welche Möglichkeiten gibt es, eine Galerie zu verzeichnen?\n\n\n\n\nGrundsätzlich immer eine gute Idee: Reinzoomen, rauszooomen, reinzoomen, rauszoomen…\nKonkret:\n\nEinen Überblick verschaffen: Wie viele Daten bekomme ich? (Welcher Umfang, welche Tiefe?)\nDie Details verstehen: Welche Fragen zu einem (zufällig gewählten) Beispiel interessieren mich und wie kann ich sie beantworten?\nEinzelfall auf Gesamtdaten verallgemeinern: Wie kann ich die Frage von meinem Einzelfall auf alles ausweiten? Was muss ich dafür abstrahieren und zusammenfassen?\nStimmt meine Verallgemeinerung? Zufällig Einzelfälle rauspicken und prüfen, ob mein Modell funktioniert und mein Verständnis der Daten korrekt ist. Passen die Einzelfälle zum großen Ganzen? Muss ich was anpassen? Was habe ich übersehen?\nWelche Einzelfälle sind erzählbar? Welche Einzelfälle sind geeignet, um das große Ganze zu verstehen? Den eigenen Verständnisprozess muss auch ein Publikum nachmachen – wie kann ich ihnen den Weg am besten zeigen?\n\n\n\n\nWenn man zu verschiedenen Themen “wie viele…” sucht, wird man oft die gleiche Verteilung sehen: Die meisten Häuser gibt es in großen Städten. Die meisten Menschen auch. Und die meisten Straßen. Und die meisten Schulen. Und die meisten Kirchen. Und die meisten Dönerbuden.\nDeshalb lohnt es sich immer, Zahlen ins Verhältnis zu setzen – beispielsweise die Anzahl der Dönerbuden zur Fläche. Oder zu Menschen. Dafür eignet sich in Deutschland das Open-Data-Angebot des Bundesamts für Kartographie und Geodäsie.\nKonkret der Datensatz “VG250-EW 31.12.”, also “Verwaltungsgebiete 1:250 000 mit Einwohnerzahlen, Stand 31.12.”. Den kann man hier herunterladen: https://gdz.bkg.bund.de/index.php/default/open-data/verwaltungsgebiete-1-250-000-mit-einwohnerzahlen-stand-31-12-vg250-ew-31-12.html\n(Ich würde das empfehlen, auszuwählen: “Stand: 31.12., Georeferenzierung: UTM32s, Format: geopackage Inhalt: Ebenen (ZIP, 71 MB)”)\nDafür gibt es verschiedene Optionen: Aufgeteilt nach Datenformaten und aufgeteilt nach Georeferenzierung. Schauen wir uns das näher an:\n\n\n\nDie Erde ist rund. Das ist unpraktisch, wenn wir eine zweidimensionale Karte malen wollen. Also müssen wir die Erde irgendwie flach kriegen. Dafür gibt es verschiedene Begriffe: Kartennetzentwurf, Kartenprojektion oder Kartenabbildung. Eine gute Übersicht gibt es beispielsweise hier.\nAm Ende geht es darum, wie Flächen auf einer Karte gezeigt werden.\nFür Deutschland ist üblich eine dieser Bezeichnungen: EPSG:32732 / WGS 84 / UTM zone 32S\nDa liegt dann nämlich Deutschland ziemlich gut auf der Karte.\nEinige relevante Links:\n\nAlle Georeferenzierungen, die für Deutschland wichtig sind beim BKG\nWikipedia auf deutsch und auf englisch\nEine nette Erklärung der EU\n\n\n\n\nTechnisch betrachtet gibt es viele unterschiedliche Geodatenformate. Weit verbreitet und gut zu handhaben sind vor allem drei: GeoJSON, Shape (shp) und GeoPackage (gpk).\n\n\nKennen wir schon als JSON.\n\n\n\nIst gleich ein ganzer Ordner von Dateien. Jede einzelne ehält eine technische Detailinformation. Wichtig zum Öffnen ist v.a. die Datei mit der Endung .shp.\n\n\n\nEine einzige Datei, die sehr viele Informationen und Daten auf verschiedenen Ebenen enthält.\n\n\n\n\nIm Geodatenbereich gibt es drei Formen von Daten: Punkte, Linien und Flächen. Am Ende ist alles entweder ein Punkt oder eine Linie oder eine Fläche.\nAll das hat in der Regel eine numerische ID. So kann man die Elemente miteinander verbinden. Wenn man beispielsweise eine Karte zeigen möchte, mit Flächen eingefärbt nach einem bestimmten Wert, dann wird der Wert über eine ID zugeordnet.\nIn Deutschland gängig ist der Amtliche Gemeindeschlüssel, kurz AGS.\nWenn es um Flächen geht, ist oft relevant, wie diese sich zueinander verhalten: Dafür gibt es eine Menge “Operationen”.\nVor allem Schnittmengen sind hier wichtig.\n\n\n\n\n\n\nVisuell\nProgrammatisch mit Python\nProgrammatisch mit R\n\n\n\n\nQGIS\nGeoPandas\nsf\n\n\n\n\n\n\n\n“Geocomputation with R”\n“Geocomputation with Python”\n“QGIS”\nPython / GeoPandas library\nR / sf library\nSehr spezifische Videos, aber manchmal gibt es ja auch sehr spezifische Fragestellungen: “Geo” Tag auf media.ccc.de; FOSSGIS steht für “Free and Open Source Geoinformation Systems” und ist eine sehr anerkannte Konferenz für den Umgang mit Freier Software im Geodaten-Bereich",
+    "crumbs": [
+      "06 Geodata"
+    ]
   },
   {
     "objectID": "session_notes/09_plot.html",
     "href": "session_notes/09_plot.html",
     "title": "09 Plot",
     "section": "",
-    "text": "tbd"
+    "text": "tbd",
+    "crumbs": [
+      "09 Plot"
+    ]
   },
   {
     "objectID": "session_notes/11_database.html",
     "href": "session_notes/11_database.html",
     "title": "11 Database",
     "section": "",
-    "text": "tbd"
-  },
-  {
-    "objectID": "session_notes/05_workflow.html#wie-finde-ich-daten-zu-einem-thema",
-    "href": "session_notes/05_workflow.html#wie-finde-ich-daten-zu-einem-thema",
-    "title": "05 Workflow",
-    "section": "",
-    "text": "Wenn ihr ein Thema im Kopf habt und dazu Daten sucht, könnten diese Links hilfreich sein."
-  },
-  {
-    "objectID": "session_notes/05_workflow.html#wo-finde-ich-inspiration",
-    "href": "session_notes/05_workflow.html#wo-finde-ich-inspiration",
-    "title": "05 Workflow",
-    "section": "Wo finde ich Inspiration?",
-    "text": "Wo finde ich Inspiration?\n\nDort könnt ihr auch stöbern, wenn ihr noch kein konkretes Thema im Kopf habt. Außerdem gibt es hier riesige Listen, die euch vielleicht inspirieren können: https://github.com/awesomedata/awesome-public-datasets, https://github.com/okhosting/awesome-open-data. Ausgewähltere Daten finden sich im Archiv des leider eingestellten Newsletters “Data is plural”, wöchentlichen Mini-Challenges des “Tidy-Tuesday” oder den Daten von “Our World in Data”."
-  },
-  {
-    "objectID": "session_notes/05_workflow.html#wie-erstelle-ich-einen-eigenen-datensatz-über-webscraping",
-    "href": "session_notes/05_workflow.html#wie-erstelle-ich-einen-eigenen-datensatz-über-webscraping",
-    "title": "05 Workflow",
-    "section": "Wie erstelle ich einen eigenen Datensatz über Webscraping?",
-    "text": "Wie erstelle ich einen eigenen Datensatz über Webscraping?\n\nWenn ihr selbst Datensätze beispielsweise über Webscraping anlegen wollt, ist die Frage: Welche Webseiten eignen sich, was erlaubt die robots.txt-Datei und wie würde ein Datensatz aussehen, der aus der Webseite entsteht? Eine Anleitung, wie ein strukturierter Datensatz aus einer Webseite wird, findet ihr hier: https://r4ds.hadley.nz/webscraping."
-  },
-  {
-    "objectID": "session_notes/05_workflow.html#methodik-pomodoro-technik",
-    "href": "session_notes/05_workflow.html#methodik-pomodoro-technik",
-    "title": "05 Workflow",
-    "section": "Methodik: Pomodoro-Technik",
-    "text": "Methodik: Pomodoro-Technik\n\nMethodisch empfehle ich sehr, mit festen Timeboxes zu arbeiten, z.B. nach der Pomodoro-Technik: ein konkretes Ziel festlegen, 25 Minuten arbeiten und dann 5 Minuten Pause machen – auch wenn man “noch nicht fertig” ist. Dann nach der Pause neu evaluieren, ob man sich verrannt hat oder die Suchstrategie anpassen könnte. Sonst verliert man sich nämlich erfahrungsgemäß leicht in der Masse der Daten."
-  },
-  {
-    "objectID": "session_notes/05_workflow.html#erst-fragen-hypothesen-formulieren-dann-analysieren",
-    "href": "session_notes/05_workflow.html#erst-fragen-hypothesen-formulieren-dann-analysieren",
-    "title": "05 Workflow",
-    "section": "Erst Fragen / Hypothesen formulieren, dann analysieren",
-    "text": "Erst Fragen / Hypothesen formulieren, dann analysieren\n\nSobald ihr Daten gefunden habt, alle möglichen Fragen formulieren und anfangen, wie zu beantworten, wie wir das geübt haben. Vermutlich wollt ihr in den Daten irgendwelche Gruppen finden, zusammenfassen und dann durchzählen oder summieren. Stichwort: Pivot-Tabellen."
-  },
-  {
-    "objectID": "session_notes/05_workflow.html#wo-finde-ich-anleitungen-zum-programmieren",
-    "href": "session_notes/05_workflow.html#wo-finde-ich-anleitungen-zum-programmieren",
-    "title": "05 Workflow",
-    "section": "Wo finde ich Anleitungen zum Programmieren?",
-    "text": "Wo finde ich Anleitungen zum Programmieren?\n\nWer das nicht mit Excel o.Ä. machen möchte, sondern sich weiter mit R als Programmiersprache beschäftigen, findet hier Anleitungen zum Daten-Import, zum Bearbeiten der Daten, oder auch zu Quarto, also der Umgebung, um Text und Code zusammen festzuhalten."
+    "text": "tbd",
+    "crumbs": [
+      "11 Database"
+    ]
   }
 ]

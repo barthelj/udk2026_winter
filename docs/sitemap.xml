@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2026-11-05_research.html</loc>
-    <lastmod>2026-11-12T13:45:58.416Z</lastmod>
+    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/05_workflow.html</loc>
+    <lastmod>2026-12-09T21:44:18.801Z</lastmod>
   </url>
   <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2026-12-17_plot.html</loc>
-    <lastmod>2026-10-21T20:43:09.918Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2026-11-19_workflow.html</loc>
-    <lastmod>2026-10-21T20:41:43.743Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2027-01-07_text.html</loc>
-    <lastmod>2026-10-21T20:43:40.427Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2026-11-12_server.html</loc>
-    <lastmod>2026-11-12T13:47:13.909Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2026-12-03_storytelling.html</loc>
+    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/07_storytelling.html</loc>
     <lastmod>2026-10-21T20:42:30.646Z</lastmod>
   </url>
   <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2026-10-22_tools.html</loc>
-    <lastmod>2026-10-25T18:59:43.933Z</lastmod>
+    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/04_server.html</loc>
+    <lastmod>2026-12-09T21:44:56.390Z</lastmod>
+  </url>
+  <url>
+    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/02_data.html</loc>
+    <lastmod>2026-12-09T21:45:57.525Z</lastmod>
+  </url>
+  <url>
+    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/08_multimedia.html</loc>
+    <lastmod>2026-10-21T20:43:17.057Z</lastmod>
+  </url>
+  <url>
+    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/03_research.html</loc>
+    <lastmod>2026-12-09T21:45:29.262Z</lastmod>
+  </url>
+  <url>
+    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/10_text.html</loc>
+    <lastmod>2026-10-21T20:43:40.427Z</lastmod>
   </url>
   <url>
     <loc>https://barthelj.github.io/udk2026_winter/docs/about.html</loc>
@@ -49,68 +49,16 @@
     <lastmod>2026-12-09T21:49:38.274Z</lastmod>
   </url>
   <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2026-11-26_geodata.html</loc>
-    <lastmod>2026-10-21T20:42:13.968Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2027-01-21_conference.html</loc>
-    <lastmod>2026-10-21T20:44:16.441Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2027-01-14_database.html</loc>
-    <lastmod>2026-10-21T20:43:56.149Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2026-10-29_data.html</loc>
-    <lastmod>2026-10-25T19:25:26.909Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2026-10-15_intro.html</loc>
-    <lastmod>2026-10-25T19:08:01.277Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/2026-12-10_multimedia.html</loc>
-    <lastmod>2026-10-21T20:43:17.057Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/00_intro.html</loc>
-    <lastmod>2026-12-09T21:23:26.412Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/05_workflow.html</loc>
-    <lastmod>2026-12-09T21:44:18.801Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/07_storytelling.html</loc>
-    <lastmod>2026-10-21T20:42:30.646Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/04_server.html</loc>
-    <lastmod>2026-12-09T21:44:56.390Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/02_data.html</loc>
-    <lastmod>2026-12-09T21:45:57.525Z</lastmod>
+    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/01_tools.html</loc>
+    <lastmod>2026-12-09T21:46:23.316Z</lastmod>
   </url>
   <url>
     <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/12_conference.html</loc>
     <lastmod>2026-10-21T20:44:16.441Z</lastmod>
   </url>
   <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/01_tools.html</loc>
-    <lastmod>2026-12-09T21:46:23.316Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/10_text.html</loc>
-    <lastmod>2026-10-21T20:43:40.427Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/03_research.html</loc>
-    <lastmod>2026-12-09T21:45:29.262Z</lastmod>
-  </url>
-  <url>
-    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/08_multimedia.html</loc>
-    <lastmod>2026-10-21T20:43:17.057Z</lastmod>
+    <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/00_intro.html</loc>
+    <lastmod>2026-12-09T21:53:03.286Z</lastmod>
   </url>
   <url>
     <loc>https://barthelj.github.io/udk2026_winter/docs/session_notes/06_geodata.html</loc>
