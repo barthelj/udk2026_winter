@@ -74,7 +74,7 @@
     "href": "session_notes/07_storytelling.html",
     "title": "07 Storytelling",
     "section": "",
-    "text": "tbd",
+    "text": "ZDF Magazin Royale / FragDenStaat: “Das Steueroasen-Verzeichnis”\nSRF: Stille Stromfresser: Rechenzentren wachsen rasant",
     "crumbs": [
       "07 Storytelling"
     ]
@@ -488,7 +488,7 @@
     "href": "session_notes/06_geodata.html",
     "title": "06 Geodata",
     "section": "",
-    "text": "BR: “Schnee war gestern”\nBR: “Ausspioniert mit Standortdaten”\nSWR: “Notfallrettung”\nZDF Magazin Royale / FragDenStaat: “Das Steueroasen-Verzeichnis”\nSRF: Stille Stromfresser: Rechenzentren wachsen rasant",
+    "text": "BR: “Schnee war gestern”\nBR: “Ausspioniert mit Standortdaten”\nSWR: “Notfallrettung”",
     "crumbs": [
       "06 Geodata"
     ]
@@ -538,9 +538,49 @@
     "href": "session_notes/06_geodata.html#beispiele-für-geschichten-mit-geodaten",
     "title": "06 Geodata",
     "section": "",
-    "text": "BR: “Schnee war gestern”\nBR: “Ausspioniert mit Standortdaten”\nSWR: “Notfallrettung”\nZDF Magazin Royale / FragDenStaat: “Das Steueroasen-Verzeichnis”\nSRF: Stille Stromfresser: Rechenzentren wachsen rasant",
+    "text": "BR: “Schnee war gestern”\nBR: “Ausspioniert mit Standortdaten”\nSWR: “Notfallrettung”",
     "crumbs": [
       "06 Geodata"
+    ]
+  },
+  {
+    "objectID": "session_notes/07_storytelling.html#beispiele-für-lang-erzählte-geschichten-mit-statischen-und-interaktiven-grafiken",
+    "href": "session_notes/07_storytelling.html#beispiele-für-lang-erzählte-geschichten-mit-statischen-und-interaktiven-grafiken",
+    "title": "07 Storytelling",
+    "section": "",
+    "text": "ZDF Magazin Royale / FragDenStaat: “Das Steueroasen-Verzeichnis”\nSRF: Stille Stromfresser: Rechenzentren wachsen rasant",
+    "crumbs": [
+      "07 Storytelling"
+    ]
+  },
+  {
+    "objectID": "session_notes/07_storytelling.html#der-weg-zur-geschichte",
+    "href": "session_notes/07_storytelling.html#der-weg-zur-geschichte",
+    "title": "07 Storytelling",
+    "section": "Der Weg zur Geschichte",
+    "text": "Der Weg zur Geschichte\nMethodisches Vorgehen, das trotzdem Freiraum für Exploration lässt:\n\nThema finden & mögliche Fragen brainstormen → aufschreiben!\nDaten suchen, Passgenauigkeit zu formulierten Fragen prüfen\nDaten und Fragen priorisieren\nGeschichte skizzieren, Grafiken entwerfen\nDaten auswerten (= in die richtige Form bringen für Grafiken und Aussagen)\nSchritte 3 und 4 in Schleifen wiederholen\nGeschichte finalisieren: Elemente bauen + zusammenfügen",
+    "crumbs": [
+      "07 Storytelling"
+    ]
+  },
+  {
+    "objectID": "session_notes/07_storytelling.html#dokumentation-und-veröffentlichung",
+    "href": "session_notes/07_storytelling.html#dokumentation-und-veröffentlichung",
+    "title": "07 Storytelling",
+    "section": "Dokumentation und Veröffentlichung",
+    "text": "Dokumentation und Veröffentlichung\nBei der Arbeit mit Daten ist es üblich, die Rohdaten in verschiedenen Schritte zu bereinigen und neu anzuordnen. Nicht immer wissen wir Wochen später noch, was genau wir eigentlich gemacht haben. Deshalb ist es wichtig, alle Arbeitsschritte einzeln festzuhalten – und am besten zu prüfen, indem man die Analyse im Schnelldurchlauf anhand dieser Anleitung nochmal durchgeht. Nur so kann man sicherstellen, dass die Daten reproduzierbar korrekt verarbeitet werden. Immer wieder fallen dabei auch noch Fehler auf – die so vor der Veröffentlichung korrigiert werden können.\nEine besondere Herausforderung ist es dabei, am Ende zu wissen, welche Zahl aus welchem Verarbeitungsschritt kommt. Das kann man sich entweder strukturiert notieren – oder technische Hilfsmittel nutzen wie beispielsweise Quarto-Notebooks. Diese Notebooks verbinden Notizen mit Code-Abschnitten – und bieten eine Lösung für das Problem, dass man bei der eigenen Analyse in der Regel in umgekehrter Reihenfolge vorgeht wie bei der Veröffentlichung.\nDer Trick ist dabei die “embed”-Funktion: Dabei kann man in einem Notebook Analyse inkl. Code notieren – und die interessantesten Outputs (Grafiken, Tabellen, einzelne Zahlen) in einem anderen Notebook einfügen, wie hier großartig von Emily Riederer erklärt: https://www.emilyriederer.com/post/quarto-comms/\nDazu braucht es zwei Dinge:\n\nJede Code-Zelle im Analyse-Notebook analyse.qmd, die referenziert werden soll, braucht ein Label, beispielsweise #| label: linechart-income-growth.\nIm Report-Notebook, das zur Veröffentlichung bestimmt ist, verweisen wir dann auf die Code-Zelle mit einer Zeiel in diesem Format: {{&lt; embed analyse.qmd#linechart-income-growth &gt;}}.\n\nWenn dann das Notebook report.qmd rendern / ausführen (mit Ctrl-Shift-K), werden alle verknüpften Notebooks mit ausgeführt. Magic… ✨\nDas heißt aber auch: An dieser Stelle werden immer alle Code-Schnipsel ausgeführt! Nervig wird das, wenn das besonders lange braucht oder Fehler prodziert. Dann bricht das Rendern nämlich ab und es gibt kein Ausgabe-Dokument. Deshalb ein Tipp: zeit- und ressourcenaufwendige Schritte auslagern und in extra Tabellen zwischenspeichern.\nAm Ende produziert Quarto standardmäßig ein html-Dokument. Das kann man im Browser öffnen und bekommt eine hübsch aufbereitete Ansicht des Reports – auch interaktiv. Wem das nicht hübsch genug ist: Das A(sehen ist natürlich flexibel anpassbar, mehr Infos dazu gibt es hier.\nWeil das nichts weiter als ein html-Dokument ist, kann man auch ins Ausgangs-Dokument report.qmd nicht nur in Markdown schreiben, sondern auch html-Code verwenden.\nAuch Datawrapper-Grafiken können über einen html-embed-Code eingebunden werden (Achtung: hier ist ein anderes “embed” gemeint, das Prinzip ist aber ähnlich, alles erscheint aus einem Guss). Ein entscheidender Unterschied: Sobald man das html im Browser öffnet, wird die Datawrapper-Grafik von deren Servern geladen. Kein Internet heißt dann keine Grafik!\nDie ganze technische Grundlage gibt es hier zum Nachlesen.\nZusätzlich kann man aus dem Ursprungs-Format auch PDF, epub, Word-Dokumente oder Präsentationen auf Knopfdruck erstellen. Oder direkt ein ganzes Buch.",
+    "crumbs": [
+      "07 Storytelling"
+    ]
+  },
+  {
+    "objectID": "session_notes/07_storytelling.html#daten-auswerten-mit-code-die-wichtigsten-schritte",
+    "href": "session_notes/07_storytelling.html#daten-auswerten-mit-code-die-wichtigsten-schritte",
+    "title": "07 Storytelling",
+    "section": "Daten auswerten mit Code – die wichtigsten Schritte",
+    "text": "Daten auswerten mit Code – die wichtigsten Schritte\n\nUmgebung vorbereiten\n\n\nlibraries / Bibliotheken / packages laden\n\nlibrary(tidyverse)\n\n\n\nDaten einlesen\n\ndf &lt;- read_csv(here::here(\"pfad/zur/Datei/ab_Projektordner.csv\"))\n\n[…]\n\n\nDaten schreiben / abspeichern\n\ndf |&gt; \n    write_csv(here::here\"pfad/zur/Datei/ab_Projektordner.csv\"))",
+    "crumbs": [
+      "07 Storytelling"
     ]
   }
 ]
